@@ -21,7 +21,7 @@
 <p><img height="249" width="563" src="https://blog.container-solutions.com/hs-fs/hubfs/kubernetes_operators_diagram2.png?width=750&name=kubernetes_operators_diagram2.png" alt=""></p>
 <p>说明： </p>
 <p>   &nbsp;&nbsp;&nbsp;a.  CRD（Customer Resource Defination）定义了一个完成Redis Cluster/Standby资源对象的完整属性，所有的运维操作需要基于对该CR对象的修改</span></p>
-<p>   &nbsp;&nbsp;&nbsp;b.  通过跟踪CR的变更事件来触发运维代码逻辑以及reconcile使资源状态不断向预期收敛  </p>
+<p>   &nbsp;&nbsp;&nbsp;b.  通过跟踪CR的变更事件来触发运维代码逻辑以及reconcile使资源状态不断向预期状态收敛  </p>
 <p> </p>
 <h3>异地机房复制示意图：</h3>
 <p><img height="332" width="667" src="http://dl2.iteye.com/upload/attachment/0088/1981/5369b533-5b9a-32e6-bbc0-14c407188e93.jpg" alt=""></p>
