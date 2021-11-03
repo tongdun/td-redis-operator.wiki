@@ -19,7 +19,7 @@
 <p style="margin-top: 15px; margin-bottom: 15px; color: #333333; font-family: Helvetica, arial, freesans, clean, sans-serif; font-size: 15px; line-height: 25px;">定位： 完全基于云原生技术，实现资源生命周期管理、故障自愈、HA等</p>
 <p> </p>
 <h1>工作原理</h1>
-<p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/gaoshengL-patch-1/1.png" height="303" alt=""></p>
+<p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/gaoshengL-patch-1/1.png" height="400" alt=""></p>
 <p>原理描述：</p>
 <p>1.   基于Canal开源产品，获取数据库增量日志数据。 什么是Canal,  请<a href="https://github.com/alibaba/canal">点击</a></p>
 <p>2.   典型管理系统架构，manager(web管理)+node(工作节点)</p>
