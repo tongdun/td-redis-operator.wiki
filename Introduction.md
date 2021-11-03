@@ -4,15 +4,12 @@
 <p style="margin-top: 15px; margin-bottom: 15px; color: #333333; font-family: Helvetica, arial, freesans, clean, sans-serif; font-size: 15px; line-height: 25px;">定位： 基于云原生技术，实现Redis主备/集群资源生命周期、HA、常规运维操作管理. </p>
 <p> </p>
 <h1>工作原理</h1>
-<p><img width="848" src="http://dl2.iteye.com/upload/attachment/0088/1189/d420ca14-2d80-3d55-8081-b9083606a801.jpg" height="303" alt=""></p>
+<p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/gaoshengL-patch-1/1.png" height="500" alt=""></p>
 <p>原理描述：</p>
-<p>1.   基于Canal开源产品，获取数据库增量日志数据。 什么是Canal,  请<a href="https://github.com/alibaba/canal">点击</a></p>
-<p>2.   典型管理系统架构，manager(web管理)+node(工作节点)</p>
-<p>&nbsp;&nbsp;&nbsp;     a.  manager运行时推送同步配置到node节点</p>
-<p>&nbsp;&nbsp;&nbsp;     b.  node节点将同步状态反馈到manager上</p>
-<p>3.  基于zookeeper，解决分布式状态调度的，允许多node节点之间协同工作. </p>
+<p>1.   基于Operator开源产品，完全在Kubernate上运维托管。 什么是Kubernate Operator,  请<a href="https://kubernetes.io/docs/concepts/extend-kubernetes/operator/">点击</a></p>
+<p>2.   支持两种Redis实例管理交付，即Redis主备和RedisCluster</p>
 <p> </p>
-<h1>otter能解决什么？</h1>
+<h1>td-redis-operator能解决什么？</h1>
 <p>1.  异构库同步</p>
 <p>&nbsp;&nbsp;&nbsp;   a.  mysql -&gt;  mysql/oracle.  (目前开源版本只支持mysql增量，目标库可以是mysql或者oracle，取决于canal的功能)</p>
 <p>2.  单机房同步 (数据库之间RTT &lt; 1ms)</p>
