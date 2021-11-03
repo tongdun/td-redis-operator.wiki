@@ -8,7 +8,6 @@
 * &nbsp;&nbsp;&nbsp;[[Otter数据一致性]]
 * &nbsp;&nbsp;&nbsp;[[Otter高可用性]]
 * &nbsp;&nbsp;&nbsp;[[Otter扩展性]]
-* [[QuickStart]]<br/>
 * [[AdminGuide]]
 * &nbsp;&nbsp;&nbsp;[[Manager使用介绍]]
 * &nbsp;&nbsp;&nbsp;[[Manager配置介绍]]
