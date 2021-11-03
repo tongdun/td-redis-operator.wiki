@@ -21,7 +21,7 @@
 <h1>工作原理</h1>
 <p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/gaoshengL-patch-1/1.png" height="500" alt=""></p>
 <p>原理描述：</p>
-<p>1.   基于Canal开源产品，获取数据库增量日志数据。 什么是Canal,  请<a href="https://github.com/alibaba/canal">点击</a></p>
+<p>1.   基于Operator开源产品，完全在Kubernate上托管。 什么是Kubernate Operator,  请<a href="https://kubernetes.io/docs/concepts/extend-kubernetes/operator/">点击</a></p>
 <p>2.   典型管理系统架构，manager(web管理)+node(工作节点)</p>
 <p>&nbsp;&nbsp;&nbsp;     a.  manager运行时推送同步配置到node节点</p>
 <p>&nbsp;&nbsp;&nbsp;     b.  node节点将同步状态反馈到manager上</p>
