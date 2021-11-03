@@ -4,8 +4,8 @@
 * [[Introduction]]<br/>
 * &nbsp;&nbsp;&nbsp;[[Otter调度模型]]
 * &nbsp;&nbsp;&nbsp;[[Otter数据入库算法]]
-* &nbsp;&nbsp;&nbsp;[[Otter双向回环控制]]
-* &nbsp;&nbsp;&nbsp;[[Otter数据一致性]]
+* &nbsp;&nbsp;&nbsp;[[主备实现原理]]
+* &nbsp;&nbsp;&nbsp;[[集群实现原理]]
 * &nbsp;&nbsp;&nbsp;[[Otter高可用性]]
 * &nbsp;&nbsp;&nbsp;[[Otter扩展性]]
 * [[QuickStart]]<br/>
