@@ -3,7 +3,7 @@ Redis由于其高性能以及简单部署目前作为主流缓存产品，而其
 
 <h3>主备模式</h3>
 <pre>
-<p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/gaoshengL-patch-1/1.png" height="500" alt=""></p>
+<p><img width="848" src="https://img2018.cnblogs.com/blog/1383365/201810/1383365-20181018133812171-293175037.png" height="500" alt=""></p>
 </pre>
 说明.
 <p>1.  insert/行记录update 执行merge sql，解决重复数据执行</p>
