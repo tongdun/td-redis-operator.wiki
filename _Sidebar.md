@@ -9,9 +9,6 @@
 * &nbsp;&nbsp;&nbsp;[[Otter高可用性]]
 * &nbsp;&nbsp;&nbsp;[[Otter扩展性]]
 * [[QuickStart]]<br/>
-* &nbsp;&nbsp;&nbsp;[[Docker_QuickStart]]
-* &nbsp;&nbsp;&nbsp;[[Manager_QuickStart]]
-* &nbsp;&nbsp;&nbsp;[[Node_QuickStart]]
 * [[AdminGuide]]
 * &nbsp;&nbsp;&nbsp;[[Manager使用介绍]]
 * &nbsp;&nbsp;&nbsp;[[Manager配置介绍]]
