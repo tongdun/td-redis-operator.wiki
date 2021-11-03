@@ -17,10 +17,10 @@
 <p>3.  云原生</p>
 <p>&nbsp;&nbsp;&nbsp;   基于K8S和容器技术，整个完全托管运行在Kubernate集群上而无需其他更多基建依赖，减少使用成本</p>
 <p> </p>
-<h3>单机房复制示意图：</h3>
-<p><img height="249" width="563" src="http://dl2.iteye.com/upload/attachment/0088/1975/dede22c8-59ca-378a-90d5-4f45b289ab30.jpg" alt=""></p>
+<h3>关于Operator：</h3>
+<p><img height="249" width="563" src="https://blog.container-solutions.com/hs-fs/hubfs/kubernetes_operators_diagram2.png?width=750&name=kubernetes_operators_diagram2.png" alt=""></p>
 <p>说明： </p>
-<p>   &nbsp;&nbsp;&nbsp;a.  数据on-Fly，尽可能不落地，更快的进行数据同步.  (开启node <span style="line-height: 1.5;">loadBalancer算法，如果Node节点S+ETL落在不同的Node上，数据会有个网络传输过程</span><span style="line-height: 1.5;">)</span></p>
+<p>   &nbsp;&nbsp;&nbsp;a.  CRD（Customer Resource Defination）定义了一个完成Redis Cluster/Standby资源对象的完整属性，所有的运维操作需要基于对该CR对象的修改</span></p>
 <p>   &nbsp;&nbsp;&nbsp;b.  node节点可以有failover /  loadBalancer.  </p>
 <p> </p>
 <h3>异地机房复制示意图：</h3>
