@@ -26,26 +26,19 @@
 <h1>相关名词解释</h1>
 <p style="font-size: 14px;"> </p>
 <h3 style="font-size: 14px;">CR核心对象demo</h3>
-<p style="font-size: 14px;"><img alt="" src="http://dl2.iteye.com/upload/attachment/0088/3048/a5583dc2-a337-3583-8b92-04298ef6fb74.jpg" height="409" width="545"></p>
+<p style="font-size: 14px;"><img alt="" src="https://github.com/tongdun/td-redis-operator/blob/gaoshengL-patch-1/2.png" height="409" width="545"></p>
 <p style="font-size: 14px;"> </p>
-<h3 style="font-size: 14px;">名词解释</h3>
+<h3 style="font-size: 14px;">核心名词解释</h3>
 <ul>
-<li>Pipeline：从源端到目标端的整个过程描述，主要由一些同步映射过程组成</li>
-<li>Channel：同步通道，单向同步中一个Pipeline组成，在双向同步中有两个Pipeline组成</li>
-<li>DataMediaPair：根据业务表定义映射关系，比如源表和目标表，字段映射，字段组等</li>
-<li>DataMedia : 抽象的数据介质概念，可以理解为数据表/mq队列定义</li>
-<li>DataMediaSource : 抽象的数据介质源信息，补充描述DateMedia</li>
-<li>ColumnPair : 定义字段映射关系</li>
-<li>ColumnGroup : 定义字段映射组</li>
-<li>Node : 处理同步过程的工作节点，对应一个jvm</li>
+<li>Name：集群名称</li>
+<li>App：关联应用</li>
+<li>Dc：机房</li>
+<li>Env: 部署环境</li>
+<li>StorageClass: 存储类型</li>
+<li>Size: 集群大小</li>
+<li>Netmode: 网络访问方式</li>
+<li>ProxyImage: proxy镜像</li>
 </ul>
-----
-<h3 style="font-size: 14px;">otter的S/E/T/L stage阶段模型</h3>
-<p><img alt="" src="http://dl2.iteye.com/upload/attachment/0088/3073/6d6e4f03-23df-3759-b7db-370e08c7b34c.png"></p>
-说明：为了更好的支持系统的扩展性和灵活性，将整个同步流程抽象为Select/Extract/Transform/Load，这么4个阶段.
-<p>Select阶段: 为解决数据来源的差异性，比如接入canal获取增量数据，也可以接入其他系统获取其他数据等。</p>
-<p>Extract/Transform/Load 阶段：类似于数据仓库的ETL模型，具体可为数据join，数据转化，数据Load的</p>
-<p> </p>
 <h1>相关实现介绍</h1>
 * &nbsp;&nbsp;&nbsp;[[主备实现原理]]
 * &nbsp;&nbsp;&nbsp;[[集群实现原理]]
