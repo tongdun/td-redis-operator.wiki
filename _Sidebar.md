@@ -3,7 +3,7 @@
 * [[Home]]
 * [[Introduction]]<br/>
 * &nbsp;&nbsp;&nbsp;[[td-redis-operator概览]]
-* &nbsp;&nbsp;&nbsp;[[Otter数据入库算法]]
+* &nbsp;&nbsp;&nbsp;[[Redis架构及场景]]
 * &nbsp;&nbsp;&nbsp;[[主备实现原理]]
 * &nbsp;&nbsp;&nbsp;[[集群实现原理]]
 * &nbsp;&nbsp;&nbsp;[[Otter高可用性]]
