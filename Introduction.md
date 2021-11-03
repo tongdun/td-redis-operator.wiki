@@ -23,24 +23,9 @@
 <p>   &nbsp;&nbsp;&nbsp;a.  CRD（Customer Resource Defination）定义了一个完成Redis Cluster/Standby资源对象的完整属性，所有的运维操作需要基于对该CR对象的修改</span></p>
 <p>   &nbsp;&nbsp;&nbsp;b.  通过跟踪CR的变更事件来触发运维代码逻辑以及reconcile使资源状态不断向预期状态收敛  </p>
 <p> </p>
-<h3>异地机房复制示意图：</h3>
-<p><img height="332" width="667" src="http://dl2.iteye.com/upload/attachment/0088/1981/5369b533-5b9a-32e6-bbc0-14c407188e93.jpg" alt=""></p>
-<p>说明： </p>
-<p>   &nbsp;&nbsp;&nbsp;a.  数据涉及网络传输，S/E/T/L几个阶段会分散在2个或者更多Node节点上，多个Node之间通过zookeeper进行协同工作  (一般是Select和Extract在一个机房的Node，Transform/Load落在另一个机房的Node)</p>
-<p>   &nbsp;&nbsp;&nbsp;b.  node节点可以有failover /  loadBalancer.  (每个机房的Node节点，都可以是集群，一台或者多台机器)</p>
-<p> </p>
-<h3>初步性能指标：</h3>
-<p>1.  单机房同步</p>
-<p>   &nbsp;&nbsp;&nbsp;a.  100tps ， 延迟100ms</p>
-<p>   &nbsp;&nbsp;&nbsp;b.  5000tps,  延迟1s</p>
-<p>2.  中美异地机房同步</p>
-<p>   &nbsp;&nbsp;&nbsp;a.  100tps ， 延迟2s</p>
-<p>   &nbsp;&nbsp;&nbsp;b.  5000tps ，延迟10s</p>
-ps. 性能指标取决于目标数据库性能，数据大小等多个因素，单机房100b大小，极限tps可以1w+
-<p> </p>
 <h1>相关名词解释</h1>
 <p style="font-size: 14px;"> </p>
-<h3 style="font-size: 14px;">otter核心model关系图</h3>
+<h3 style="font-size: 14px;">CR核心对象demo</h3>
 <p style="font-size: 14px;"><img alt="" src="http://dl2.iteye.com/upload/attachment/0088/3048/a5583dc2-a337-3583-8b92-04298ef6fb74.jpg" height="409" width="545"></p>
 <p style="font-size: 14px;"> </p>
 <h3 style="font-size: 14px;">名词解释</h3>
