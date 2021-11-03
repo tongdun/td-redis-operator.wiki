@@ -10,19 +10,12 @@
 <p>2.   支持两种Redis实例管理交付，即Redis主备和RedisCluster</p>
 <p> </p>
 <h1>td-redis-operator能解决什么？</h1>
-<p>1.  异构库同步</p>
-<p>&nbsp;&nbsp;&nbsp;   a.  mysql -&gt;  mysql/oracle.  (目前开源版本只支持mysql增量，目标库可以是mysql或者oracle，取决于canal的功能)</p>
-<p>2.  单机房同步 (数据库之间RTT &lt; 1ms)</p>
-<p>&nbsp;&nbsp;&nbsp;   a. 数据库版本升级</p>
-<p>&nbsp;&nbsp;&nbsp;   b. 数据表迁移</p>
-<p>&nbsp;&nbsp;&nbsp;   c. 异步二级索引</p>
-<p>3.  异地机房同步 (比如阿里巴巴国际站就是杭州和美国机房的数据库同步，RTT &gt; 200ms，<strong>亮点</strong>)</p>
-<p>&nbsp;&nbsp;&nbsp;   a. 机房容灾</p>
-<p>4.  双向同步</p>
-<p>&nbsp;&nbsp;&nbsp;    a.  避免回环算法  (通用的解决方案，支持大部分关系型数据库)</p>
-<p>&nbsp;&nbsp;&nbsp;    b.  数据一致性算法   (保证双A机房模式下，数据保证最终一致性，<strong>亮点</strong>)</p>
-<p>5.  文件同步</p>
-<p>&nbsp;&nbsp;&nbsp;    a.  站点镜像  (进行数据复制的同时，复制关联的图片，比如复制产品数据，同时复制产品图片).</p>
+<p>1.  Redis实例资源生命周期管理</p>
+<p>&nbsp;&nbsp;&nbsp;   管理运维redis不同模式资源增删改整个上线下线流程</p>
+<p>2.  Operator实现故障自愈</p>
+<p>&nbsp;&nbsp;&nbsp;   使用Operator的informer和reconcile机制，将DBA日常运维操作编码，实现云上的故障自愈，降低DBA心智成本</p>
+<p>3.  云原生</p>
+<p>&nbsp;&nbsp;&nbsp;   基于K8S和容器技术，整个完全托管运行在Kubernate集群上而无需其他更多基建依赖，减少使用成本</p>
 <p> </p>
 <h3>单机房复制示意图：</h3>
 <p><img height="249" width="563" src="http://dl2.iteye.com/upload/attachment/0088/1975/dede22c8-59ca-378a-90d5-4f45b289ab30.jpg" alt=""></p>
@@ -69,9 +62,5 @@ ps. 性能指标取决于目标数据库性能，数据大小等多个因素，�
 <p>Extract/Transform/Load 阶段：类似于数据仓库的ETL模型，具体可为数据join，数据转化，数据Load的</p>
 <p> </p>
 <h1>相关实现介绍</h1>
-* &nbsp;&nbsp;&nbsp;[[Otter调度模型]]
-* &nbsp;&nbsp;&nbsp;[[Otter数据入库算法]]
-* &nbsp;&nbsp;&nbsp;[[Otter双向回环控制]]
-* &nbsp;&nbsp;&nbsp;[[Otter数据一致性]]
-* &nbsp;&nbsp;&nbsp;[[Otter高可用性]]
-* &nbsp;&nbsp;&nbsp;[[Otter扩展性]]
+* &nbsp;&nbsp;&nbsp;[[主备实现原理]]
+* &nbsp;&nbsp;&nbsp;[[集群实现原理]]
