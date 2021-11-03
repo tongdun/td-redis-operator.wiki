@@ -21,13 +21,8 @@
 <h1>工作原理</h1>
 <p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/gaoshengL-patch-1/1.png" height="500" alt=""></p>
 <p>原理描述：</p>
-<p>1.   基于Operator开源产品，完全在Kubernate上托管。 什么是Kubernate Operator,  请<a href="https://kubernetes.io/docs/concepts/extend-kubernetes/operator/">点击</a></p>
-<p>2.   典型管理系统架构，manager(web管理)+node(工作节点)</p>
-<p>&nbsp;&nbsp;&nbsp;     a.  manager运行时推送同步配置到node节点</p>
-<p>&nbsp;&nbsp;&nbsp;     b.  node节点将同步状态反馈到manager上</p>
-<p>3.  基于zookeeper，解决分布式状态调度的，允许多node节点之间协同工作. </p>
-<h3>什么是canal? </h3>
-otter之前开源的一个子项目，开源链接地址：<a href="http://github.com/alibaba/canal">http://github.com/alibaba/canal</a>
+<p>1.   基于Operator开源产品，完全在Kubernate上运维托管。 什么是Kubernate Operator,  请<a href="https://kubernetes.io/docs/concepts/extend-kubernetes/operator/">点击</a></p>
+<p>2.   支持两种Redis实例管理交付，即Redis主备和RedisCluster</p>
 <p> </p>
 <h1>Introduction</h1>
 <p>See the page for Introduction: [[Introduction]].</p>
@@ -40,21 +35,6 @@ otter之前开源的一个子项目，开源链接地址：<a href="http://githu
 <h1>常见问题</h1>
 <p>See the page for FAQ: [[FAQ]]</p>
 <p> </p>
-
-<h1>版本相关: </h1>
-<p>1. 建议版本：4.2.15  (otter开源版本从内部演变而来，所以初始版本直接从4.x开始) </p>
-<p>2. 下载发布包：<a href="https://github.com/alibaba/otter/releases">download</href> </p>
-<p>3. maven依赖 ： 暂无 </p>
-<p>4. 详细的issues列表可查看：<a href="http://alibaba.github.io/otter/release.html">ReleaseNotes</a></p>
-
-<h1>如何参与：</h1>
-
-1. 代码
-提交pull request : <a href="https://help.github.com/articles/using-pull-requests">https://help.github.com/articles/using-pull-requests</a>
-<p> </p>
-
-
-
 <p>1.  <span style="color: #333333; font-family: Helvetica, arial, freesans, clean, sans-serif; font-size: 15px; line-height: 25px;">qq交流群： 161559791</span></p>
 <p><span style="color: #333333; font-family: Helvetica, arial, freesans, clean, sans-serif; font-size: 15px; line-height: 25px;">2.  </span><span style="color: #333333; font-family: Helvetica, arial, freesans, clean, sans-serif; font-size: 15px; line-height: 25px;">邮件交流： jianghang115@gmail.com</span></p>
 <p><span style="color: #333333; font-family: Helvetica, arial, freesans, clean, sans-serif; font-size: 15px; line-height: 25px;">3.  </span><span style="color: #333333; font-family: Helvetica, arial, freesans, clean, sans-serif; font-size: 15px; line-height: 25px;">新浪微博： agapple0002</span></p>
