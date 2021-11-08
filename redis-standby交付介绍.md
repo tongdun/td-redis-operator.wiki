@@ -1,10 +1,8 @@
  <div class="blog_content">
     <div style="font-size: 14px;" class="iteye-blog-content-contain">
 <h3>CRD</h3>
-```javascript
-$(document).ready(function () {
-    alert('RUNOOB');
-});
+``` java
+private
 ```
 ---
 apiVersion: apiextensions.k8s.io/v1beta1
