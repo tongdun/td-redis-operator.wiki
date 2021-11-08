@@ -7,7 +7,7 @@
 <p>Redis Operator由以下核心机制实现</p>
 <li>CRD充分提供用户类似于面向对象编程方式来定义自己在Kubernate上的实体管理对象</li>
 <li>注册对象变更发现机制，所有Redis CR对象的变更会被发现而做出对Redis资源的对应调整</li>
-<li>recicole</li>
+<li>reconcile机制保证期望状态和最终状态不一致的情况下不断重试最终收敛到保持一致</li>
 </ol>
 <p>网络因素是一个很重要的问题，</p>
 <p>&nbsp;&nbsp;&nbsp;   a.  比如中美网络延迟RTT，平均为200ms，这直接会影响整个系统的架构设计。</p>
