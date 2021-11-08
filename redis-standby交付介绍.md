@@ -4,7 +4,7 @@
 ```python
     #!/usr/bin/env python3
     print("Hello, World!");
-    ```
+```
 ---
 apiVersion: apiextensions.k8s.io/v1beta1
 kind: CustomResourceDefinition
