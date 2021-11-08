@@ -2,7 +2,6 @@
     <div style="font-size: 14px;" class="iteye-blog-content-contain">
 <h3>CRD</h3>
 ```
-python
     #!/usr/bin/env python3
     print("Hello, World!");
 
