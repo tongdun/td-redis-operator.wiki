@@ -1,11 +1,12 @@
 <div class="blog_content">
     <div style="font-size: 14px;" class="iteye-blog-content-contain">
-<h1>背景</h1>
-<p> 在介绍调度模型之前，首先了解一下otter系统要解决的异地机房的网络环境.  </p>
-<p> </p>
+<h1>介绍</h1>
+<p> 总的来说td-redis-operator是根据同盾自身Rdis运维经验提炼出的Redis Operator，以下是Operator的简明逻辑</p>
+<p style="font-size: 14px;"><img alt="" src="https://github.com/tongdun/td-redis-operator/blob/gaoshengL-patch-1/2.png" height="409"
 <ol>
-<li>中美网络延迟 (平均200ms)</li>
-<li>中美传输速度 (2~6MB/s)</li>
+<p>Redis Operator由以下核心机制实现</p>
+<li>CRD充分提供用户类似于面向对象编程方式来定义自己在Kubernate上的实体管理对象</li>
+<li>注册对象变更发现机制，所有Redis CR对象的变更会被发现而做出对Redis资源的对应调整</li>
 </ol>
 <p>网络因素是一个很重要的问题，</p>
 <p>&nbsp;&nbsp;&nbsp;   a.  比如中美网络延迟RTT，平均为200ms，这直接会影响整个系统的架构设计。</p>
