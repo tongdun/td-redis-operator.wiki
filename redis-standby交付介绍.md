@@ -1,34 +1,117 @@
  <div class="blog_content">
     <div style="font-size: 14px;" class="iteye-blog-content-contain">
-<h1> 背景</h1>
-<p style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">otter4.0发布至今也差不多有近一年的时间，中间过程有着比较曲折经历，拥抱了许多变化，目前otter4已经在逐步替换otter3，继续服务icbu的相关中美同步业务，otter3即将成为过去式。</p>
-<p style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;"> </p>
-<h1 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">otter4管理系统(manager)</h1>
-<p style="background-image: none; margin-top: 10px; margin-bottom: 10px;">比如我们内部系统使用了otter.alibaba-inc.com的域名，后续文档描述的时候会基于此域名链接</p>
-<p> </p>
-<h3>系统登录 </h3>
-<p style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">匿名访问时只拥有同步状态的查询权限，可考虑与自己用户授权管理.</p>
-<p style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;"> </p>
-<h3 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">同步管理</h3>
-<p style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">  <img width="718" src="http://dl2.iteye.com/upload/attachment/0088/2579/ae92dd57-891a-3734-a879-246d2bf385d7.png" height="413" alt=""><br> </p>
-<h3 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">同步模式配置 (点击同步列表右边的查看/编辑链接)</h3>
-<p style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;"><img src="http://dl2.iteye.com/upload/attachment/0088/2603/35d8d83c-d322-345b-943f-ec6b564a3c47.png" alt=""><br>说明：</p>
-<p style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">   a. 同步一致性</p>
-<ol>
-<li style="font-size: 14px; color: #000000; font-family: Helvetica, Tahoma, Arial, sans-serif;">基于数据库反查 (简单点说，就是强制反查数据库，从binlog中拿到pk，直接反查对应数据库记录进行同步，回退到几天前binlog进行消费时避免同步老版本的数据时可采用)</li>
-<li style="font-size: 14px; color: #000000; font-family: Helvetica, Tahoma, Arial, sans-serif;">基于当前日志变更 (基于binlog/redolog解析出来的字段变更值进行同步，不做数据库反查，推荐使用)</li>
-</ol>
-<p> </p>
-<p style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">   b. 同步模式</p>
-<ol>
-<li><span style="color: #333333; font-family: Arial, Helvetica, FreeSans, sans-serif;"><span style="line-height: 21px;">行模式 (兼容otter3的处理方案，改变记录中的任何一个字段，触发整行记录的数据同步，在目标库执行merge sql)</span></span></li>
-<li><span style="color: #333333; font-family: Arial, Helvetica, FreeSans, sans-serif;"><span style="line-height: 21px;">列模式 (基于log中的具体变更字段，按需同步)</span></span></li>
-</ol>
-<p style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">   c.  特殊组合： (同样支持)</p>
-<ol>
-<li>基于数据库反查+列模式</li>
-<li>基于当前日志变更+行模式</li>
-</ol>
+<h3>CRD</h3>
+
+---
+apiVersion: apiextensions.k8s.io/v1beta1
+kind: CustomResourceDefinition
+metadata:
+  annotations:
+    controller-gen.kubebuilder.io/version: v0.3.0
+  creationTimestamp: null
+  name: redisstandbies.cache.tongdun.net
+spec:
+  group: cache.tongdun.net
+  names:
+    kind: RedisStandby
+    listKind: RedisStandbyList
+    plural: redisstandbies
+    singular: redisstandby
+  scope: Namespaced
+  subresources:
+    status: {}
+  validation:
+    openAPIV3Schema:
+      description: RedisStandby defines application redis masterslave
+      properties:
+        apiVersion:
+          description: 'APIVersion defines the versioned schema of this representation
+            of an object. Servers should convert recognized schemas to the latest
+            internal value, and may reject unrecognized values. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#resources'
+          type: string
+        kind:
+          description: 'Kind is a string value representing the REST resource this
+            object represents. Servers may infer this from the endpoint the client
+            submits requests to. Cannot be updated. In CamelCase. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds'
+          type: string
+        metadata:
+          type: object
+        spec:
+          description: Spec defines the desired props of redis master slave
+          properties:
+            app:
+              type: string
+            capacity:
+              description: Redis memory capacity
+              type: integer
+            dc:
+              type: string
+            env:
+              type: string
+            image:
+              description: Image defines image of redis master slave
+              type: string
+            monitorimage:
+              type: string
+            netmode:
+              type: string
+            realname:
+              type: string
+            secret:
+              description: Secret defines secret for redis
+              type: string
+            sentinelimage:
+              description: SentinelImage defines image of sentinel
+              type: string
+            storageclass:
+              type: string
+            vip:
+              type: string
+          required:
+          - app
+          - image
+          - monitorimage
+          - netmode
+          - realname
+          - sentinelimage
+          - storageclass
+          - vip
+          type: object
+        status:
+          description: Status defines the current status of redis master slave
+          properties:
+            capacity:
+              type: integer
+            clusterIP:
+              description: ClusterIP defines internal cluster ip used by redis master
+              type: string
+            externalip:
+              type: string
+            gmtCreate:
+              description: Resource create time
+              type: string
+            phase:
+              description: Phase defines a phase
+              type: string
+          required:
+          - clusterIP
+          - externalip
+          - gmtCreate
+          - phase
+          type: object
+      type: object
+  version: v1alpha1
+  versions:
+  - name: v1alpha1
+    served: true
+    storage: true
+status:
+  acceptedNames:
+    kind: ""
+    plural: ""
+  conditions: []
+  storedVersions: []
+
 <h3 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">同步简要信息 (点击同步列表上的通道Channel名字的链接)</h3>
 <p style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;"><img width="770" src="http://dl2.iteye.com/upload/attachment/0088/2581/269bea05-beb3-3567-be23-2312afe47b01.png" height="233" alt=""><br>说明：</p>
 <ul>
