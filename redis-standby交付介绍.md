@@ -6,7 +6,7 @@
     #!/usr/bin/env python3
     print("Hello, World!");
 
-```
+
 ---
 apiVersion: apiextensions.k8s.io/v1beta1
 kind: CustomResourceDefinition
@@ -116,7 +116,7 @@ status:
     plural: ""
   conditions: []
   storedVersions: []
-
+```
 <h3 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">同步简要信息 (点击同步列表上的通道Channel名字的链接)</h3>
 <p style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;"><img width="770" src="http://dl2.iteye.com/upload/attachment/0088/2581/269bea05-beb3-3567-be23-2312afe47b01.png" height="233" alt=""><br>说明：</p>
 <ul>
