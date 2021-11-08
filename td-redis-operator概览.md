@@ -2,7 +2,7 @@
     <div style="font-size: 14px;" class="iteye-blog-content-contain">
 <h1>介绍</h1>
 <p> 总的来说td-redis-operator是根据同盾自身Rdis运维经验提炼出的Redis Operator，以下是Operator的简明逻辑</p>
-<p style="font-size: 14px;"><img alt="" src="https://github.com/tongdun/td-redis-operator/blob/gaoshengL-patch-1/2.png" height="409"
+<p style="font-size: 14px;"><img alt="" src="https://github.com/tongdun/td-redis-operator/blob/gaoshengL-patch-1/3.png" height="409"
 <ol>
 <p>Redis Operator由以下核心机制实现</p>
 <li>CRD充分提供用户类似于面向对象编程方式来定义自己在Kubernate上的实体管理对象</li>
