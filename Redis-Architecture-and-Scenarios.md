@@ -1,4 +1,4 @@
-# About Redis
+# Redis Architecture and Scenarios
 
 Redis is currently a mainstream caching product due to its high performance and simple deployment, and due to its simple architecture implementation and deployment, it is very suitable for combining cloud native technology to achieve cloud autonomy. The following is an introduction to Redis and applicable scenarios
 
