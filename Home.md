@@ -1,5 +1,5 @@
 
-![td-redis-operator](docs/imgs/td-redis-operator-logo.jpg)
+![td-redis-operator](https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-logo.jpg)
 
 
 Switch Languages: <a href="README.md">English Documents</a>  |  <a href="README-zh.md">中文文档</a>
