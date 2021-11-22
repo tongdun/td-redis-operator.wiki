@@ -1,31 +1,27 @@
-# 关于Redis
+# About Redis
 
-Redis由于其高性能以及简单部署目前作为主流缓存产品，而其由于架构实施部署简单非常适合结合云原生技术去实现云上自治，以下是Redis简介以及适用场景
+Redis is currently a mainstream caching product due to its high performance and simple deployment, and due to its simple architecture implementation and deployment, it is very suitable for combining cloud native technology to achieve cloud autonomy. The following is an introduction to Redis and applicable scenarios
 
-## 主备模式
+## Primary and standby mode
+![td-redis-operator](https://github.com/tongdun/td-redis-operator/blob/gaoshengL-patch-1/3.png)
 
-<img width="848" src="https://github.com/tongdun/td-redis-operator/blob/gaoshengL-patch-1/3.png" height="500" alt=""></p>
+Architecture:
+* As shown above, the active/standby architecture introduces sentinel as the HA component to achieve failover based on the synchronization of the active/standby instance.
+* The client watches the new configuration by monitoring the sentinel's events.
 
+Scenes:
+* The main-standby architecture generally cannot store large amounts of memory.
+* Suitable for high frequency query of a small amount of hot data, QPS usually upper limit is 10w.
 
-架构:
-* 如上所示主备架构在主备实例同步的基础上引入哨兵（sentinel）做为HA组件实现故障切换。
-* 客户端通过监听哨兵的事件来watch新的配置。
+## Cluster mode
 
-场景:
-* 主备架构一般无法存储较大内存。
-* 适合少量热点数据高频查询，QPS通常上限在10w。
+![td-redis-operator](https://imgs.developpaper.com/imgs/4287487956-5db7f58744418_articlex.jpg)
 
-## 集群模式
+Architecture:
+* Decentralized architecture design, data is distributed through hash slots.
+* The nodes communicate through the gossip protocol and participate in failover at the same time.
 
-
-<p><img width="848" src="https://imgs.developpaper.com/imgs/4287487956-5db7f58744418_articlex.jpg" height="500" alt=""></p>
-
-
-架构:
-* 去中心化的架构设计，数据通过hash slot进行分布。
-* 节点间通过gossip协议进行通讯，同时参与故障切换。
-
-场景:
-* 通常1T以内的存内存存储场景。
-* 为了避免跨节点的数据请求所以推荐一些简单查询的应用场景。
+Scenes:
+*Usually, the scene is stored in the internal memory within 1T.
+* In order to avoid cross-node data requests, some simple query application scenarios are recommended.
 
