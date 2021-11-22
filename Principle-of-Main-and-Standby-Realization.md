@@ -1,6 +1,4 @@
-  <div class="blog_content">
-    <div class="iteye-blog-content-contain">
-<h1>架构</h1>
+# 架构
 <p><img width="705" src="https://github.com/tongdun/td-redis-operator/blob/gaoshengL-patch-1/4.png" height="800" alt=""></p>
 <ol>
 <li>Pod分布在不同的物理机，每个Pod包含redis-docker(2POD)或sentinel-docker(3POD)</li>
