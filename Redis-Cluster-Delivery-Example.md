@@ -1,4 +1,6 @@
-# CRD Example
+# Redis Cluster Delivery Example
+
+## CRD Example
 
 ```
 apiVersion: apiextensions.k8s.io/v1beta1
@@ -127,7 +129,7 @@ status:
   storedVersions: []
 ```
 
-# CR Example
+## CR Example
 
 
 ```
