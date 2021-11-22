@@ -1,46 +1,47 @@
-# 架构
+# Architecture
 
 ![td-redis-operator](https://github.com/tongdun/td-redis-operator/blob/gaoshengL-patch-1/6.png)
 
-架构释义：
+Structure interpretation:
 
-* 整个部署形态遵从Redis Cluster集群拓扑并引入Predixy作为集群的代理层。
-* Redis Cluster的group对应一个statfulset，比如XX-0，那么group中的主备将名为XX-0-0和XX-0-1，而在CR对象中的status会动态记录对应group对应的槽位。
-* Redis实例的底层存储是可选的，结合storageclass可以接入本地盘（empty dir）或者ceph（pvc）等。
-* 每个Redis Pod具备sidecar exporter镜像，可以流畅接入prometheus。
+* The entire deployment conforms to the Redis Cluster cluster topology and introduces Predixy as the agent layer of the cluster.
+* The group of Redis Cluster corresponds to a statfulset, such as XX-0, then the active and standby in the group will be named XX-0-0 and XX-0-1, and the status in the CR object will dynamically record the slot corresponding to the group Bit.
+* The underlying storage of the Redis instance is optional. Combined with the storageclass, it can be connected to the local disk (empty dir) or ceph (pvc), etc.
+* Each Redis Pod has a sidecar exporter mirror, which can smoothly connect to prometheus.
 
-Redis Cluster CRD定义示例：
+Redis Cluster CRD definition example:
 
 ![td-redis-operator](https://github.com/tongdun/td-redis-operator/blob/gaoshengL-patch-1/7.png)
 
-# 集群创建
+# Cluster creation
 
-集群的组织过程完全有Operator负责，整个流程是将运维部署过程编码化。
+Operator is responsible for the organization process of the cluster, and the entire process is to code the operation and maintenance deployment process.
 
-以下是几个关键步骤：
+Here are a few key steps:
 
-* 前台服务通过用户键入的存储大小计算group数量以及单节点的maxmemroy。
-* 根据group数量创建sts的过程中，会等待所有（group数量*2）的Redis Pod正常提供服务后，此时Pod均是独立且不存在角色，此时调用cluster创建API命令组织X-N-0成为集群。
-* X-N-1作为slave分别加入集群中对应的group中。
+* The foreground service calculates the number of groups and the maxmemroy of a single node based on the storage size entered by the user.
+* In the process of creating sts according to the number of groups, it will wait for all (number of groups*2) Redis Pods to provide services normally. At this time, the Pods are independent and have no roles. At this time, call the cluster to create the API command to organize XN-0 to become Cluster.
+* X-N-1 is added to the corresponding group in the cluster as a slave.
 
-# 集群扩容
+# Cluster expansion
 
-集群扩容是个复杂的过程一方面扩容分为横向扩容和纵向扩容，另一方面作为在线扩容如何对线上的影响最小化也是需要考虑的。
+Cluster expansion is a complicated process. On the one hand, expansion is divided into horizontal expansion and vertical expansion. On the other hand, how to minimize the impact of online expansion on the line also needs to be considered.
 
-## 纵向扩容
+## Vertical expansion
 
-* 纵向扩容对在线服务影响是最小的，只有存储需求大小未超过当前group数量*32G（单节点存储上限）即实施纵向扩容。
-* 只要被Opertor识别为纵向扩容需求，那么计算好单节点新容量，将通过config set和configmap更新持久化。
+* Vertical expansion has the smallest impact on online services. Only if the storage demand size does not exceed the current number of groups * 32G (single node storage upper limit), vertical expansion will be implemented.
+* As long as it is recognized as a vertical expansion requirement by the Operator, the new capacity of a single node is calculated, and the persistence will be updated through config set and configmap.
 
-## 横向扩容</p>
+## Horizontal expansion
 
-* 当存储寻求超过当前group数量*32G，那么将进入横向扩容逻辑。
-* 计算好需要新增的group数量，创建对应的statefulset，并依次加入集群后,通过Rebalance来达到数据均衡。
-* 数据平衡好后新的slot信息将会被记录到CR对象的status中。
+* When the storage seeking exceeds the current number of groups*32G, it will enter the horizontal expansion logic.
+* Calculate the number of groups that need to be added, create the corresponding statefulset, and join the cluster in turn, and achieve data balance through Rebalance.
+* After the data is balanced, the new slot information will be recorded in the status of the CR object.
 
-# 故障切换
+# Failover
 
-处理流程
+Processing flow:
 
-* 单点故障的发生的时候，故障节点将被识别而删除。
-* 对于group中新创建的Redis实例将被识别出对应sts对应的group将其与对应group当前的master建立主从同步。
+* When a single point of failure occurs, the failed node will be identified and deleted.
+* For the newly created Redis instance in the group, the group corresponding to the corresponding sts will be identified and the master-slave synchronization will be established with the current master of the corresponding group.
+
