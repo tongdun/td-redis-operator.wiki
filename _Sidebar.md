@@ -1,9 +1,9 @@
 *Contents*
 
-* [[【中文】 首页]]
-* [[【中文】 基本介绍]]<br/>
-    + [[【中文】 td-redis-operator概览]]
-    + [[【中文】 Redis架构及场景]]
+* [[【中文】首页]]
+* [[【中文】基本介绍]]<br/>
+    + [[【中文】td-redis-operator概览]]
+    + [[【中文】Redis架构及场景]]
     + [[Principle of Main and Standby Realization]]
     + [[Principles of Cluster Implementation]]
 * [[Deploy Guide]]<br/>
