@@ -1,4 +1,4 @@
-*Contents*
+# Contents
 
 * [[Home]]
 * [[Introduction]]<br/>
@@ -21,7 +21,7 @@
 <br>
 
 
-*中文目录*
+# 中文目录
 
 * [[【中文】首页]]
 * [[【中文】基本介绍]]<br/>
