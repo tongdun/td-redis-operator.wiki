@@ -9,6 +9,6 @@
 * [[Deploy Guide]]<br/>
 * [[Admin Guide]]
     + [[Redis Standby Delivery Example]]
-    - [[Redis Cluster Delivery Example]]
+    + [[Redis Cluster Delivery Example]]
 * [[Performance Testing]]
 * [[FAQ]]
