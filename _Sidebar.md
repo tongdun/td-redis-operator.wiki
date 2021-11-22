@@ -2,10 +2,10 @@
 
 * [[Home]]
 * [[Introduction]]<br/>
-* &nbsp;&nbsp;&nbsp;[[td-redis-operator概览]]
-* &nbsp;&nbsp;&nbsp;[[Redis架构及场景]]
-* &nbsp;&nbsp;&nbsp;[[主备实现原理]]
-* &nbsp;&nbsp;&nbsp;[[集群实现原理]]
+* &nbsp;&nbsp;&nbsp;[[Overview of td-redis-operator]]
+* &nbsp;&nbsp;&nbsp;[[Redis Architecture and Scenarios]]
+* &nbsp;&nbsp;&nbsp;[[Principle of Main and Standby Realization]]
+* &nbsp;&nbsp;&nbsp;[[Principles of Cluster Implementation]]
 * [[部署]]<br/>
 * [[AdminGuide]]
 * &nbsp;&nbsp;&nbsp;[[Redis Standby交付介绍]]
