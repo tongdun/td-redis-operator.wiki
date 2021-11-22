@@ -1,10 +1,8 @@
-# Introduction
 
 * Name: td-redis-operator
 * Language: pure go development
 * Positioning: Completely based on cloud native technology to realize resource lifecycle management, fault self-healing, HA, etc.
 
-Click here to view detailed information about Introduction.
 
 <br>
 
@@ -18,42 +16,43 @@ Principle description:
 
 <br>
 
-## td-redis-operator能解决什么？
-* Redis实例资源生命周期管理
-&nbsp;&nbsp;&nbsp;   管理运维redis不同模式资源增删改整个上线下线流程
-* 2.  Operator实现故障自愈
-&nbsp;&nbsp;&nbsp;   使用Operator的informer和reconcile机制，将DBA日常运维操作编码，实现云上的故障自愈，降低DBA心智成本
-*3.  云原生
-&nbsp;&nbsp;&nbsp;   基于K8S和容器技术，整个完全托管运行在Kubernate集群上而无需其他更多基建依赖，减少使用成本
+## What can `td-redis-operator` solve?
+* Redis instance resource lifecycle management
+&nbsp;&nbsp;&nbsp;   Management, operation and maintenance of different modes of redis, adding, deleting and modifying the entire online and offline process.
+* 2.  Operator realizes fault self-healing
+&nbsp;&nbsp;&nbsp;   Use Operator's informer and reconcile mechanism to code DBA daily operation and maintenance operations, realize self-healing of faults on the cloud, and reduce DBA mental costs.
+* 3.  Cloud native concept
+&nbsp;&nbsp;&nbsp;   Based on K8S and container technology, the entire fully managed and run on the Kubernate cluster without the need for more infrastructure dependencies, reducing usage costs.
 <br>
 
-## 关于Operator：
+## About Operator：
 
 ![td-redis-operator](https://blog.container-solutions.com/hs-fs/hubfs/kubernetes_operators_diagram2.png)
 
-说明：
-* CRD（Customer Resource Defination）定义了一个完成Redis Cluster/Standby资源对象的完整属性，所有的运维操作需要基于对该CR对象的修改
-* 通过跟踪CR的变更事件来触发运维代码逻辑以及reconcile使资源状态不断向预期状态收敛
+illustrate:
+* CRD (Customer Resource Defination) defines a complete attribute to complete the Redis Cluster/Standby resource object. All operation and maintenance operations need to be based on the modification of the CR object.
+* Trigger the operation and maintenance code logic and reconcile by tracking the change event of CR to make the resource state converge to the expected state continuously.
 
-# 相关名词解释</h1>
+# Explanation of related terms
 
-## CR核心对象demo
+## CR core object demo
 
 ![td-redis-operator](https://github.com/tongdun/td-redis-operator/blob/gaoshengL-patch-1/2.png)
 
-## 核心名词解释
+## Core term explanation
 
-* Name：集群名称
-* App：关联应用
-* Dc：机房
-* Env: 部署环境
-* StorageClass: 存储类型
-* Size: 集群大小
-* Netmode: 网络访问方式
-* ProxyImage: proxy镜像
-
+* Name: cluster name
+* App: associated application
+* Dc: computer room
+* Env: deployment environment
+* StorageClass: storage type
+* Size: cluster size
+* Netmode: Network access method
+* ProxyImage: proxy mirror
 <br>
 
-## 相关实现介绍
-* &nbsp;&nbsp;&nbsp;[[主备实现原理]]
-* &nbsp;&nbsp;&nbsp;[[集群实现原理]]
+## Related implementation introduction
+
+* &nbsp;&nbsp;&nbsp;[[Principle of Main and Standby Realization]]
+* &nbsp;&nbsp;&nbsp;[[Principles of Cluster Implementation]]
+
