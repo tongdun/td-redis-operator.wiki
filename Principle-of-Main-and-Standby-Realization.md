@@ -1,30 +1,28 @@
-# 架构
+# Architecture
 
 ![td-redis-operator](https://github.com/tongdun/td-redis-operator/blob/gaoshengL-patch-1/4.png)
 
-* Pod分布在不同的物理机，每个Pod包含redis-docker(2个POD)或sentinel-docker(3个POD)。
-* 应用只需要配置redis VIP(ClusterIP)访问Redis集群。
-* redis/sentinel在容器起来时执行deploy程序初始化加入集群。
-* 采用k8s有状态副本集，启动顺序遵顺，Pod有序启动，Sentinel启动后Redis容器启动。
-* 调度尽量打散，可支持SSD可选，IO可控制。
+* Pods are distributed on different physical machines, and each Pod contains redis-docker (2 PODs) or sentinel-docker (3 PODs).
+* The application only needs to configure redis VIP (ClusterIP) to access the Redis cluster.
+* Redis/sentinel executes the deploy program when the container is up to initialize and join the cluster.
+* Using k8s stateful replica set, the startup sequence is in order, the Pod starts in an orderly manner, and the Redis container starts after the Sentinel starts.
+* Dispatch the scheduling as much as possible, support SSD optional, and IO controllable.
 
-##几点注意：
-* 前段请求路由不引入代理而只由service根据readniess判断master info是否为master自主进行切换。
-* 客户端连接只配置vip地址，没有使用传统的sentinel连接方式是因为在实际线上运维过程中sentinel全挂而主备节点IP也发生变化的情况下客户端watch机制会丢失真正的master节点地址信息而无法自愈，只能通过重新应用主动去拉取配置。
+## A few notes:
+* The previous request routing does not introduce an agent, and only the service judges whether the master info is the master to switch autonomously according to readniess.
+* Only the VIP address is configured for the client connection, and the traditional sentinel connection method is not used because the sentinel is fully suspended during the actual online operation and maintenance process and the IP of the active and standby nodes also changes. The client watch mechanism will lose the real master node. The address information cannot be self-healed, and the configuration can only be actively pulled by reapplying.
 
-
-# deploy实现逻辑
+# Implementation process
 
 ![td-redis-operator](https://github.com/tongdun/td-redis-operator/blob/gaoshengL-patch-1/5.png)
 
-* redis容器需要等待sentinel容器副本集全部起来启动，对空的sentinel进行注册。
-* 对于非空注册信息的sentinel，如果注册信息异常，redis容器启动的时候redis deploy那么会清空sentinel的信息进行新注册，如果是ok的注册信息那么deploy会找到master节点作为slave加入。
-* 当遇到灾难性主备节点同时挂的情况，第一个启动的master节点会拉取远端的备份数据加载启动。
-* sentinel单点故障的时候会从其他sentinel获取master节点信息注册，而所有sentinel故障时会判断master节点是否存在而注册。
+* The redis container needs to wait for all sentinel container replica sets to start up and register the empty sentinel.
+* For sentinel with non-empty registration information, if the registration information is abnormal, redis deploy will clear the sentinel information for new registration when the redis container starts. If it is ok, then deploy will find the master node to join as a slave.
+* When encountering a catastrophic situation where the primary and secondary nodes hang at the same time, the first master node to start will pull the remote backup data to load and start.
+* When sentinel single point of failure, it will obtain master node information registration from other sentinels, and when all sentinel fails, it will judge whether the master node exists and register.
 
+# About scaling
 
-# 关于扩缩容
-
-由于Redis的配置项均是可以动态修改，那么扩缩容（maxmemory）以及其他配置均可以通过td-redis-operator config set进行设置同时变更配置文件configmap来持久化得修改。
+Since Redis configuration items can be dynamically modified, the expansion and contraction (maxmemory) and other configurations can be set through td-redis-operator config set and the configuration file configmap can be changed to be persistently modified.
 
 
