@@ -2,13 +2,13 @@
 
 * [[Home]]
 * [[Introduction]]<br/>
-* &nbsp;&nbsp;&nbsp;[[Overview of td-redis-operator]]
-* &nbsp;&nbsp;&nbsp;[[Redis Architecture and Scenarios]]
-* &nbsp;&nbsp;&nbsp;[[Principle of Main and Standby Realization]]
-* &nbsp;&nbsp;&nbsp;[[Principles of Cluster Implementation]]
+** [[Overview of td-redis-operator]]
+** [[Redis Architecture and Scenarios]]
+** [[Principle of Main and Standby Realization]]
+** [[Principles of Cluster Implementation]]
 * [[Deploy Guide]]<br/>
 * [[Admin Guide]]
-* &nbsp;&nbsp;&nbsp;[[Redis Standby Delivery Example]]
-* &nbsp;&nbsp;&nbsp;[[Redis Cluster Delivery Example]]
+** [[Redis Standby Delivery Example]]
+** [[Redis Cluster Delivery Example]]
 * [[Performance Testing]]
 * [[FAQ]]
