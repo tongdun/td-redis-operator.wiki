@@ -17,11 +17,11 @@ Principle description:
 <br>
 
 ## What can `td-redis-operator` solve?
-* Redis instance resource lifecycle management
+* Redis instance resource lifecycle management <br>
 &nbsp;&nbsp;&nbsp;   Management, operation and maintenance of different modes of redis, adding, deleting and modifying the entire online and offline process.
-* 2.  Operator realizes fault self-healing
+* Operator realizes fault self-healing <br>
 &nbsp;&nbsp;&nbsp;   Use Operator's informer and reconcile mechanism to code DBA daily operation and maintenance operations, realize self-healing of faults on the cloud, and reduce DBA mental costs.
-* 3.  Cloud native concept
+* Cloud native concept <br>
 &nbsp;&nbsp;&nbsp;   Based on K8S and container technology, the entire fully managed and run on the Kubernate cluster without the need for more infrastructure dependencies, reducing usage costs.
 <br>
 
