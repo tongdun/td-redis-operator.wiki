@@ -57,7 +57,7 @@ Click here to view detailed information about FAQ.
 
 You can also seek help in other ways:
 * issue： <a href="https://github.com/tongdun/td-redis-operator/issues">issues</a>
-* email： gaosheng.liang1024@gmail.com
+* email： gaosheng.liang1024@gmail.com / shijun.hou@tongdun.net
 
 <br>
 <br>
