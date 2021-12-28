@@ -3,7 +3,7 @@ Redis由于其高性能以及简单部署目前作为主流缓存产品，而其
 
 <h3>主备模式</h3>
 <pre>
-<p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/gaoshengL-patch-1/3.png" height="500" alt=""></p>
+<p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/gaoshengL-patch-1/3.jepg" height="500" alt=""></p>
 </pre>
 架构
 <p>1.  如上所示主备架构在主备实例同步的基础上引入哨兵（sentinel）做为HA组件实现故障切换</p>
