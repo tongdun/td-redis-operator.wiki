@@ -27,6 +27,18 @@ spec:
 <h3 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">参数说明</h3>
 
 ```
+app           关联应用
+capacity      容量，单位Mb
+dc            机房
+env           可选（demo，production）
+image         Redis镜像
+monitorimage  exporter镜像
+netmode       网络模式，可选（ClusterIP、NodePort）
+realname      负责人
+secret        密码
+sentinelimage 哨兵镜像
+storageclass  PVC
+vip           外部网络访问地址，无实际功能
 
 ```
 
