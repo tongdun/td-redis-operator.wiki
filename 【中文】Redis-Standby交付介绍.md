@@ -1,26 +1,9 @@
+# Redis Standby Delivery Example
+
+## CRD Example
+
 <h3 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">资源实例</h3>
 
-```
-kind: RedisCluster
-metadata:
-  name: redis-cluster-trump
-  namespace: redis
-spec:
-  app: cluster-trump
-  capacity: 32768
-  dc: hz
-  env: demo
-  image: 10.58.11.90:55000/redis-cluster:0.2
-  monitorimage: 10.58.11.90:55000/redis-exporter:1.0
-  netmode: ClusterIP
-  proxyimage: 10.58.11.90:55000/predixy:1.0
-  proxysecret: "123"
-  realname: demo
-  secret: abc
-  size: 3
-  storageclass: ""
-  vip: 172.17.128.8
-```
 ```
 kind: RedisStandby
 metadata:
@@ -30,15 +13,33 @@ spec:
   app: standby-tom
   capacity: 2048
   dc: hz
-  env: production
-  image: 10.58.11.90:55000/redis-standby:1.0
-  monitorimage: 10.58.11.90:55000/redis-exporter:1.0
+  env: demo
+  image: tongduncloud/redis-standby:1.0
+  monitorimage: tongduncloud/redis-exporter:1.0
   netmode: ClusterIP
   realname: sa
   secret: "123"
-  sentinelimage: 10.58.11.90:55000/sentinel-standby:0.8
+  sentinelimage: tongduncloud/sentinel-standby:0.8
   storageclass: ""
   vip: 172.17.128.8
+
+```
+<h3 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">参数说明</h3>
+
+```
+app           关联应用
+capacity      容量，单位Mb
+dc            机房
+env           可选（demo，production）
+image         Redis镜像
+monitorimage  exporter镜像
+netmode       网络模式，可选（ClusterIP、NodePort）
+realname      负责人
+secret        密码
+sentinelimage 哨兵镜像
+storageclass  PVC
+vip           外部网络访问地址，无实际功能
+
 ```
 
 </div>
