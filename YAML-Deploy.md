@@ -1,11 +1,11 @@
 <div class="blog_content">
     <div style="font-size: 14px;" class="iteye-blog-content-contain">
-Structure interpretation:
+部署前划重点:
 
-* The entire deployment conforms to the Redis Cluster cluster topology and introduces Predixy as the agent layer of the cluster.
-* The group of Redis Cluster corresponds to a statfulset, such as `XX-0`, then the active and standby in the group will be named `XX-0-0` and `XX-0-1`, and the status in the CR object will dynamically record the slot corresponding to the group Bit.
-* The underlying storage of the Redis instance is optional. Combined with the storageclass, it can be connected to the `local disk` (empty dir) or `ceph` (pvc), etc.
-* Each Redis Pod has a sidecar exporter mirror, which can smoothly connect to prometheus.
+* 最新镜像推送在https://hub.docker.com/u/tongduncloud，请根据需求修改部署文件中镜像地址
+* 由于用户环境不同，创建CR对象过程中，需要指定ENV，目前提供三类（demo、staging、production），主要区别在于cpu/memory request/limit以及pod亲和度，比如demo级别无资源和亲和度要求，production要求固定资源以及pod分布在不同的pod，倘如只是简单节点无法部署production环境
+* 除了yaml部署同样支持helm部署
+
 <h3>YAML</h3>
 kubectl create -f 以下yaml部署文件
 
