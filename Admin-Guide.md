@@ -1,4 +1,4 @@
 ## Related admin guide
 
-* &nbsp;&nbsp;&nbsp;[[Principle of Main and Standby Realization]]
+* &nbsp;&nbsp;&nbsp;[[Redis Standby Delivery Example]]
 * &nbsp;&nbsp;&nbsp;[[Principles of Cluster Implementation]]
