@@ -41,7 +41,7 @@ Principle description:
 
 # QuickStart
 
-<a href="https://github.com/tongdun/td-redis-operator/wiki">Click here to view detailed information</a> about QuickStart.
+<a href="https://github.com/tongdun/td-redis-operator/wiki/YAML-Deploy">Click here to view detailed information</a> about QuickStart.
 
 <br>
 
