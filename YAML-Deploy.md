@@ -507,12 +507,12 @@ spec:
   capacity: 2048
   dc: hz
   env: production
-  image: 10.58.11.90:55000/redis-standby:0.8
+  image: 10.58.11.90:55000/redis-standby:1.0
   monitorimage: 10.58.11.90:55000/redis-exporter:1.0
   netmode: ClusterIP
   realname: sa
   secret: "123"
-  sentinelimage: 10.58.11.90:55000/sentinel-standby:0.6
+  sentinelimage: 10.58.11.90:55000/sentinel-standby:0.8
   storageclass: ""
   vip: 172.17.128.8
 ```
