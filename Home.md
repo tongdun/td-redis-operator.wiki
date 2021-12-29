@@ -2,7 +2,7 @@
 ![td-redis-operator](https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-logo.jpg)
 
 
-Switch Languages: <a href="https://github.com/tongdun/td-redis-operator/wiki">English Documents</a>  |  <a href="https://github.com/tongdun/td-redis-operator/wiki/【中文】首页">中文文档</a>
+Switch Languages: <a href="https://github.com/tongdun/td-redis-operator/wiki">English Documents</a>  |  <a href="https://github.com/tongdun/td-redis-operator/wiki/首页">中文文档</a>
 
 <br>
 
