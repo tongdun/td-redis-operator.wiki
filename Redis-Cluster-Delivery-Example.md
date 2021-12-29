@@ -1,4 +1,4 @@
-<h3 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">资源实例</h3>
+<h3 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">Resource instance</h3>
 
 ```
 kind: RedisCluster
@@ -21,32 +21,32 @@ spec:
   storageclass: ""
   vip: 172.17.128.8
 ```
-<h3 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">参数说明</h3>
+<h3 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">Parameter Description</h3>
 
 ```
-app          关联应用，注意name目前需要要求等于redis-{app},如示例
-capacity     容量，单位Mb
-dc           机房
-env          可选（demo，staging，prodction）
-image        redis镜像
-monitorimage exporter镜像
-netmode      网络模式（ClusterIP、NodePort）
-proxyimage   代理镜像
-proxysecret  代理密码
-realname     负责人
-secret       redis密码
-size         集群group数量
-storageclass pvc
-vip          无实际功能
+app          Associated applications, note that the name currently needs to be equal to redis-{app}, as shown in the example
+capacity     Capacity, unit Mb
+dc           Data center
+env          Optional（demo，staging，prodction）
+image        Redis image
+monitorimage Exporter image
+netmode      Network mode（ClusterIP、NodePort）
+proxyimage   Proxy image
+proxysecret  Proxy secret
+realname     Admin username
+secret       Redis password
+size         Number of cluster groups
+storageclass kubernetes pvc
+vip          Reserved function
 
 
 ```
 
-<h3 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">资源访问以及展示</h3>
-资源地址为
-实际地址10.246.94.225
-代理地址10.246.183.54
-注意两个地址均可以访问资源，但是由于predixy还不是十分健全，推荐使用实际生产地址访问，而代理地址可以作为导数据地址
+<h3 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">Resource access and display</h3>
+The resource address is
+Actual address 10.246.94.225
+Proxy address 10.246.183.54
+Note that both addresses can access resources, but because `predixy` is not very sound, it is recommended to use the actual production address to access, and the proxy address can be used as the data leading address
 
 ```
 # kubectl -n redis get pod
