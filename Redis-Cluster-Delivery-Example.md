@@ -22,23 +22,22 @@ spec:
   vip: 172.17.128.8
 ```
 ```
-kind: RedisStandby
-metadata:
-  name: redis-standby-tom
-  namespace: redis
-spec:
-  app: standby-tom
-  capacity: 2048
-  dc: hz
-  env: production
-  image: 10.58.11.90:55000/redis-standby:1.0
-  monitorimage: 10.58.11.90:55000/redis-exporter:1.0
-  netmode: ClusterIP
-  realname: sa
-  secret: "123"
-  sentinelimage: 10.58.11.90:55000/sentinel-standby:0.8
-  storageclass: ""
-  vip: 172.17.128.8
+app          关联应用，注意name目前需要要求等于redis-{app},如示例
+capacity     容量，单位Mb
+dc           机房
+env          可选（demo，staging，prodction）
+image        redis镜像
+monitorimage exporter镜像
+netmode      网络模式（ClusterIP、NodePort）
+proxyimage   代理镜像
+proxysecret  代理密码
+realname     负责人
+secret       redis密码
+size         集群group数量
+storageclass pvc
+vip          无实际功能
+
+
 ```
 
 </div>
