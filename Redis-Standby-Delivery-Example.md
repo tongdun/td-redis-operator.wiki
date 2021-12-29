@@ -42,7 +42,6 @@ vip           External network access address, Reserved function
 
 ```
 
-</div>
 
 <h3 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">Resource access and display</h3>
 
@@ -63,5 +62,4 @@ predixy-redis-cluster-trump   ClusterIP   10.246.183.54   <none>        6379/TCP
 
 ```
 
-</div>
 
