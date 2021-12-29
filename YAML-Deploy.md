@@ -1,5 +1,11 @@
 <div class="blog_content">
     <div style="font-size: 14px;" class="iteye-blog-content-contain">
+Structure interpretation:
+
+* The entire deployment conforms to the Redis Cluster cluster topology and introduces Predixy as the agent layer of the cluster.
+* The group of Redis Cluster corresponds to a statfulset, such as `XX-0`, then the active and standby in the group will be named `XX-0-0` and `XX-0-1`, and the status in the CR object will dynamically record the slot corresponding to the group Bit.
+* The underlying storage of the Redis instance is optional. Combined with the storageclass, it can be connected to the `local disk` (empty dir) or `ceph` (pvc), etc.
+* Each Redis Pod has a sidecar exporter mirror, which can smoothly connect to prometheus.
 <h3>YAML</h3>
 kubectl create -f 以下yaml部署文件
 
