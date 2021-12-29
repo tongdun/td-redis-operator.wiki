@@ -1,13 +1,21 @@
 <div class="blog_content">
     <div style="font-size: 14px;" class="iteye-blog-content-contain">
+部署前划重点:
+
+* 最新镜像推送在<a href="https://hub.docker.com/u/tongduncloud/">td镜像仓库</a>,请根据需求修改部署文件中镜像地址
+* 由于用户环境不同，创建CR对象过程中，需要指定ENV，目前提供三类（demo、staging、production），主要区别在于cpu/memory request/limit以及pod亲和度，比如demo级别无资源和亲和度要求，production要求固定资源以及pod分布在不同的pod，倘如只是简单节点无法部署production环境
+* 除了yaml部署同样支持helm部署
+
 <h3>YAML</h3>
+kubectl create -f 以下yaml部署文件
 
 ```
+
 apiVersion: v1
 kind: Namespace
 metadata:
   name: redis
-
+---
 apiVersion: apiextensions.k8s.io/v1
 kind: CustomResourceDefinition
 metadata:
@@ -135,7 +143,7 @@ status:
     plural: ""
   conditions: []
   storedVersions: []
-
+---
 apiVersion: apiextensions.k8s.io/v1
 kind: CustomResourceDefinition
 metadata:
@@ -247,7 +255,7 @@ status:
     plural: ""
   conditions: []
   storedVersions: []
-
+---
 apiVersion: rbac.authorization.k8s.io/v1
 kind: Role
 metadata:
@@ -278,7 +286,7 @@ rules:
   - get
   - list
   - watch
-
+---
 apiVersion: rbac.authorization.k8s.io/v1
 kind: Role
 metadata:
@@ -331,7 +339,7 @@ rules:
   - get
   - list
   - watch
-
+---
 apiVersion: rbac.authorization.k8s.io/v1
 kind: RoleBinding
 metadata:
@@ -345,7 +353,7 @@ subjects:
 - kind: ServiceAccount
   name: admin
   namespace: redis
-
+---
 apiVersion: rbac.authorization.k8s.io/v1
 kind: RoleBinding
 metadata:
@@ -359,7 +367,7 @@ subjects:
 - kind: ServiceAccount
   name: operator
   namespace: redis
-
+---
 apiVersion: rbac.authorization.k8s.io/v1
 kind: ClusterRole
 metadata:
@@ -379,7 +387,7 @@ rules:
   - get
   - list
   - watch
-
+---
 apiVersion: rbac.authorization.k8s.io/v1
 kind: ClusterRoleBinding
 metadata:
@@ -392,13 +400,13 @@ subjects:
 - kind: ServiceAccount
   name: admin
   namespace: redis
-
+---
 apiVersion: v1
 kind: ServiceAccount
 metadata:
   name: operator
   namespace: redis
-
+---
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -425,7 +433,7 @@ spec:
         - /app/operator
         - --namespace=redis
         - --v=6
-        image: tongduncloud/redis-priv-operator:20211217-4924aaee645
+        image: 10.58.11.90:55000/redis-priv-operator:20211224-4924aaee645
         imagePullPolicy: Always
         name: operator
         resources:
@@ -451,7 +459,6 @@ spec:
 <h3 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">资源实例</h3>
 
 ```
-apiVersion: cache.tongdun.net/v1alpha1
 kind: RedisCluster
 metadata:
   name: redis-cluster-trump
@@ -460,20 +467,19 @@ spec:
   app: cluster-trump
   capacity: 32768
   dc: hz
-  env: production
-  image: 172.17.128.8:55000/db/redis-cluster:0.2
-  monitorimage: 172.17.128.8:55000/db/redis-exporter:1.0
-  netmode: NodePort
-  proxyimage: 172.17.128.8:55000/db/predixy:1.0
+  env: demo
+  image: 10.58.11.90:55000/redis-cluster:0.2
+  monitorimage: 10.58.11.90:55000/redis-exporter:1.0
+  netmode: ClusterIP
+  proxyimage: 10.58.11.90:55000/predixy:1.0
   proxysecret: "123"
   realname: demo
-  secret: B213547b69b13224
+  secret: abc
   size: 3
   storageclass: ""
   vip: 172.17.128.8
 ```
 ```
-apiVersion: cache.tongdun.net/v1alpha1
 kind: RedisStandby
 metadata:
   name: redis-standby-tom
@@ -483,12 +489,12 @@ spec:
   capacity: 2048
   dc: hz
   env: production
-  image: 172.17.128.8:55000/db/redis-standby:0.8
-  monitorimage: 172.17.128.8:55000/db/redis-exporter:1.0
-  netmode: NodePort
+  image: 10.58.11.90:55000/redis-standby:1.0
+  monitorimage: 10.58.11.90:55000/redis-exporter:1.0
+  netmode: ClusterIP
   realname: sa
   secret: "123"
-  sentinelimage: 172.17.128.8:55000/db/sentinel-standby:0.6
+  sentinelimage: 10.58.11.90:55000/sentinel-standby:0.8
   storageclass: ""
   vip: 172.17.128.8
 ```
