@@ -33,10 +33,10 @@ monitorimage Exporter image
 netmode      Network mode（ClusterIP、NodePort）
 proxyimage   Proxy image
 proxysecret  Proxy secret
-realname     Admin username
+realname     Admin user name
 secret       Redis password
 size         Number of cluster groups
-storageclass kubernetes pvc
+storageclass Kubernetes PVC
 vip          Reserved function
 
 
