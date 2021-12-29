@@ -46,6 +46,7 @@ vip          Reserved function
 The resource address is
 Actual address 10.246.94.225
 Proxy address 10.246.183.54
+
 Note that both addresses can access resources, but because `predixy` is not very sound, it is recommended to use the actual production address to access, and the proxy address can be used as the data leading address
 
 ```
