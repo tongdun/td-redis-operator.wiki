@@ -1,4 +1,4 @@
 ## Related admin guide
 
 * &nbsp;&nbsp;&nbsp;[[Redis Standby Delivery Example]]
-* &nbsp;&nbsp;&nbsp;[[Principles of Cluster Implementation]]
+* &nbsp;&nbsp;&nbsp;[[Redis Cluster Delivery Example]]
