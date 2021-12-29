@@ -10,25 +10,7 @@
 kubectl create -f 以下yaml部署文件
 
 ```
-apiVersion: cache.tongdun.net/v1alpha1
-kind: RedisStandby
-metadata:
-  name: redis-standby-tom
-  namespace: redis
-spec:
-  app: standby-tom
-  capacity: 2048
-  dc: hz
-  env: production
-  image: 10.58.11.90:55000/redis-standby:0.8
-  monitorimage: 10.58.11.90:55000/redis-exporter:1.0
-  netmode: ClusterIP
-  realname: sa
-  secret: "123"
-  sentinelimage: 10.58.11.90:55000/sentinel-standby:0.6
-  storageclass: ""
-  vip: 172.17.128.8
-[root@k8s-node-cassandra-d-010058011090 ~]# cat final.yaml
+
 apiVersion: v1
 kind: Namespace
 metadata:
