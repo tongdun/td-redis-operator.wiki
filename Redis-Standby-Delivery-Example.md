@@ -2,7 +2,7 @@
 
 ## CRD Example
 
-<h3 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">资源实例</h3>
+<h3 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">Resource instance</h3>
 
 ```
 kind: RedisStandby
@@ -24,29 +24,31 @@ spec:
   vip: 172.17.128.8
 
 ```
-<h3 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">参数说明</h3>
+<h3 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">Parameter Description</h3>
 
 ```
-app           关联应用
-capacity      容量，单位Mb
-dc            机房
-env           可选（demo，production）
-image         Redis镜像
-monitorimage  exporter镜像
-netmode       网络模式，可选（ClusterIP、NodePort）
-realname      负责人
-secret        密码
-sentinelimage 哨兵镜像
-storageclass  PVC
-vip           外部网络访问地址，无实际功能
+app           Associated application
+capacity      Capacity, unit Mb
+dc            Data Center
+env           Optional（demo，production）
+image         Redis image
+monitorimage  Exporter image
+netmode       Network mode, Optional（ClusterIP、NodePort）
+realname      Admin user name
+secret        secret
+sentinelimage sentinel image
+storageclass  Kubernetes PVC
+vip           External network access address, Reserved function
 
 ```
 
 </div>
 
-<h3 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">资源访问以及展示</h3>
-资源地址10.246.183.54
-注意其中一个节点处于非ready状态属于合理，详见原理
+<h3 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">Resource access and display</h3>
+
+Resource address 10.246.183.54
+
+Note that it is reasonable for one of the nodes to be in a `notReady` state, see the principle for details.
 
 ```
 # kubectl -n redis get pod
