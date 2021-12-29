@@ -2,6 +2,7 @@
     <div style="font-size: 14px;" class="iteye-blog-content-contain">
 <h3>YAML</h3>
 kubectl create -f 以下yaml部署文件
+
 ```
 apiVersion: cache.tongdun.net/v1alpha1
 kind: RedisStandby
