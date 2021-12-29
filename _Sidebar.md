@@ -8,7 +8,7 @@
     + [[Principles of Cluster Implementation]]
 * [[Deploy Guide]]<br/>
     + [[YAML Deploy]]
-    + [[Helm Deploy(recommend)]]
+    + [[Helm Deploy]]
 * [[Admin Guide]]
     + [[Redis Standby Delivery Example]]
     + [[Redis Cluster Delivery Example]]
