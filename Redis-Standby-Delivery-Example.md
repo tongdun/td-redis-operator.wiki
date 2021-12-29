@@ -46,6 +46,7 @@ vip           外部网络访问地址，无实际功能
 
 <h3 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">资源访问以及展示</h3>
 资源地址10.246.183.54
+注意其中一个节点处于非ready状态属于合理，详见原理
 
 ```
 # kubectl -n redis get pod
