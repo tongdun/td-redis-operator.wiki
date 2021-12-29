@@ -21,6 +21,8 @@ spec:
   storageclass: ""
   vip: 172.17.128.8
 ```
+<h3 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">参数说明</h3>
+
 ```
 app          关联应用，注意name目前需要要求等于redis-{app},如示例
 capacity     容量，单位Mb
