@@ -1,6 +1,6 @@
 # Architecture
 
-![td-redis-operator](https://github.com/tongdun/td-redis-operator/blob/gaoshengL-patch-1/6.png)
+![td-redis-operator](https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-arch.jpg)
 
 Structure interpretation:
 
