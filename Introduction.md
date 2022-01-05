@@ -37,7 +37,28 @@ illustrate:
 
 ## CR core object demo
 
-![td-redis-operator](https://github.com/tongdun/td-redis-operator/blob/gaoshengL-patch-1/2.png)
+```
+apiVersion: cache.tongdun.net/v1alpha1
+  kind: RedisCluster
+  metadata:
+    name: redis-cluster-rat
+    namespace: redis-cluster
+  spec:
+    app: cluster-rat
+    capacity: 32768
+    dc: hz
+    env: production
+    image: tongduncloud/redis-cluster:0.2
+    monitorimage: tongduncloud/redis-exporter:1.0
+    netmode: ClusterIP
+    proxyimage: tongduncloud/predixy:1.0
+    proxysecret: abc
+    realname: dba
+    secret: abc
+    size: 3
+    storageclass: ""
+    vip: ""
+```
 
 ## Core term explanation
 
