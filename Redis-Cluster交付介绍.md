@@ -49,6 +49,7 @@ vip          无实际功能
 Note that both addresses can access resources, but because `predixy` is not very sound, it is recommended to use the actual production address to access, and the proxy address can be used as the data leading address
 
 ```
+
 # kubectl -n redis get pod
 predixy-redis-cluster-trump-5bd48f6fd8-ftxm4   1/1     Running   0          3h59m
 predixy-redis-cluster-trump-5bd48f6fd8-scmwn   1/1     Running   0          3h59m
