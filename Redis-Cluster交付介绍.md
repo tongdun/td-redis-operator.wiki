@@ -46,7 +46,7 @@ vip          无实际功能
 访问地址
 实际地址 10.246.94.225
 代理地址 10.246.183.54
-Note that both addresses can access resources, but because `predixy` is not very sound, it is recommended to use the actual production address to access, and the proxy address can be used as the data leading address
+注意两个地址均可以访问,但由于predixy并不完善,建议还是在生产环境使用实际访问,代理地址可以用于日常数据导入
 
 ```
 
