@@ -46,8 +46,7 @@ vip          无实际功能
 访问地址
 实际地址 10.246.94.225
 代理地址 10.246.183.54
-
-注意两个地址均 is recommended to use the actual production address to access, and the proxy address can be used as the data leading address
+Note that both addresses can access resources, but because `predixy` is not very sound, it is recommended to use the actual production address to access, and the proxy address can be used as the data leading address
 
 ```
 # kubectl -n redis get pod
