@@ -40,4 +40,30 @@ vip          无实际功能
 
 ```
 
+```
+
+<h3 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">资源访问以及展示</h3>
+访问地址
+实际地址 10.246.94.225
+代理地址 10.246.183.54
+
+注意两个地址均 is recommended to use the actual production address to access, and the proxy address can be used as the data leading address
+
+```
+# kubectl -n redis get pod
+predixy-redis-cluster-trump-5bd48f6fd8-ftxm4   1/1     Running   0          3h59m
+predixy-redis-cluster-trump-5bd48f6fd8-scmwn   1/1     Running   0          3h59m
+redis-cluster-trump-0-0                        2/2     Running   0          3h59m
+redis-cluster-trump-0-1                        2/2     Running   0          3h59m
+redis-cluster-trump-1-0                        2/2     Running   0          3h59m
+redis-cluster-trump-1-1                        2/2     Running   0          3h59m
+redis-cluster-trump-2-0                        2/2     Running   0          3h59m
+redis-cluster-trump-2-1                        2/2     Running   0          3h59m
+# kubectl -n redis get svc
+NAME                          TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)     AGE
+predixy-redis-cluster-trump   ClusterIP   10.246.183.54   <none>        6379/TCP    4h
+redis-cluster-trump           ClusterIP   10.246.94.225   <none>        6379/TCP    4h1m
+
+```
+
 </div>
