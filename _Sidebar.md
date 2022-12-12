@@ -12,6 +12,10 @@
 * [[Admin Guide]]
     + [[Redis Standby Delivery Example]]
     + [[Redis Cluster Delivery Example]]
+* [[Web Manager]]
+    + [[Overview of Web Manager]]
+    + [[Deploy]]
+    + [[User Manual]]
 * [[Performance Testing]]
 * [[FAQ]]
 
@@ -33,6 +37,10 @@
 * [[管理指南]]
     + [[Redis Standby交付介绍]]
     + [[Redis Cluster交付介绍]]
+* [[Web管理]]
+    + [[Web管理概览]]
+    + [[部署]]
+    + [[用户手册]]
 * [[性能测试]]
 * [[常见问题回答]]
 
