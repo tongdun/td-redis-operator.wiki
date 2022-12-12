@@ -2,7 +2,7 @@
     <div style="font-size: 14px;" class="iteye-blog-content-contain">
 <h1>简介</h1>
 <p> 在td-redis-operator早期版本中，资源的创建还是依赖手动后台提交CR去创建资源，这需要用户具备一定的K8S技术知识储备。为了进一步降低operator的使用心智负担，在这个版本中集成Web管理界面</p>
-<p><img height="249" width="563" src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-main.png" alt=""></p>
+<p><img height="300" width="600" src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-main.png" alt=""></p>
 <ol>
 <p>Redis Operator由以下核心机制实现</p>
 <li>CRD充分提供用户类似于面向对象编程方式来定义自己在kubernetes上的实体管理对象</li>
