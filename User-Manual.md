@@ -5,7 +5,7 @@
 </pre>
 <p>Overview page provides information and simple search and detailed information and function entrance.</p>
 
-<h3>CRUD</h3>
+<h3>Create Redis</h3>
 <pre>
 <p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-create-ms.png" height="500" alt=""></p>
 <p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-create-cluster.png" height="500" alt=""></p>
@@ -15,7 +15,7 @@
 <p>3. NodeIP usage premise: K8S compatible external network scheme, also provides actual IP, this combined svc NodePort method.</p>
 <p>4. "VIP:Nodeport" visit method provided by external IP for Qi.</p>
 
-<h3>function page</h3>
+<h3>Function page</h3>
 <pre>
 <p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-operator.png" height="500" alt=""></p>
 </pre>
