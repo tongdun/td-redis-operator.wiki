@@ -29,6 +29,8 @@ $ kubectl apply -f https://raw.githubusercontent.com/tongdun/td-redis-operator/m
 $ kubectl -n redis get svc manager
 NAME      TYPE        CLUSTER-IP   EXTERNAL-IP   PORT(S)    AGE
 manager   ClusterIP   10.59.52.4   <none>        8088/TCP   7d1h
-获取的cluster ip:port即服务地址，如果k8s和外部网络不通，考虑svc类型改为node port方式
+<br>
+The "cluster ip:port" shown above is the service address.
+If the K8S cluster does not communicate with the external network, you can consider changing the SVC type to "nodeport", and use nodeport for external access.
 ```
 <br>
