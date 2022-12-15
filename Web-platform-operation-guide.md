@@ -14,7 +14,7 @@
 <p>1. You can remove it from the overview page, point out to the back side of redis.</p>
 <p>2. Supporting HA and Cluster type, can be arranged according to the built-in standard.</p>
 <p>3. NodeIP usage premise: K8S compatible external network scheme, also provides actual IP, this combined svc NodePort method.</p>
-<p>4. "VIP:Nodeport" visit method provided by external IP for Qi.</p>
+<p>4. After the external IP is enabled, the web platform will automatically display the external access method of "VIP:Nodeport", and you can use it to directly access redis.</p>
 <br>
 
 <h3>Details page</h3>
