@@ -14,7 +14,7 @@ helm repo add td-redis-operator https://tongdun.github.io/td-redis-operator/char
 helm repo update
 ```
 
-_See [helm repo](https://helm.sh/docs/helm/helm_repo/) for command documentation._
+_View [helm repo](https://helm.sh/docs/helm/helm_repo/) for command documentation._
 
 ## Install Chart
 
@@ -31,7 +31,7 @@ $ helm install --namespace=redis [RELEASE_NAME] td-redis-operator/td-redis-opera
 # By default. cluster/standby redis are installed, and the dashboard is installed at the same time
 ```
 
-_See [RedisStandby and RedisCluster](https://github.com/tongdun/td-redis-operator/wiki/Redis-Standby-Delivery-Example)._
+_View [RedisStandby and RedisCluster](https://github.com/tongdun/td-redis-operator/wiki/Redis-Standby-Delivery-Example)._
 
 ```
 # kubectl  get pod
@@ -61,7 +61,7 @@ $ helm install --namespace=redis [RELEASE_NAME] td-redis-operator/td-redis-opera
 You can <a href="https://github.com/tongdun/td-redis-operator/wiki/Install-the-Web-Platform">view more installation instructions about the web management platform</a>.
 
 
-_See [helm install](https://helm.sh/docs/helm/helm_install/) for command documentation._
+_View [helm install](https://helm.sh/docs/helm/helm_install/) for command documentation._
 
 
 
@@ -74,7 +74,7 @@ $ helm uninstall [RELEASE_NAME]
 
 This removes all the Kubernetes components associated with the chart and deletes the release.
 
-_See [helm uninstall](https://helm.sh/docs/helm/helm_uninstall/) for command documentation._
+_View [helm uninstall](https://helm.sh/docs/helm/helm_uninstall/) for command documentation._
 
 CRDs created by this chart are not removed by default and should be manually cleaned up:
 
@@ -93,4 +93,4 @@ $ helm upgrade [RELEASE_NAME] td-redis-operator/td-redis-operator
 With Helm v3, CRDs created by this chart are not updated by default and should be manually updated. Consult also
 the [Helm Documentation on CRDs](https://helm.sh/docs/chart_best_practices/custom_resource_definitions).
 
-_See [helm upgrade](https://helm.sh/docs/helm/helm_upgrade/) for command documentation._
+_View [helm upgrade](https://helm.sh/docs/helm/helm_upgrade/) for command documentation._
