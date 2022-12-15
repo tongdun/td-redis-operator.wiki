@@ -13,3 +13,7 @@ $ kubectl apply -f https://raw.githubusercontent.com/tongdun/td-redis-operator/m
 $ kubectl apply -f https://raw.githubusercontent.com/tongdun/td-redis-operator/main/cr/redis_standby.yaml
 
 ```
+
+<h3>About the installation of web management platform components:</h3>
+
+https://github.com/tongdun/td-redis-operator/wiki/Install-the-Web-Platform
