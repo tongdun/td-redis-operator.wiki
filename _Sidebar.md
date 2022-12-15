@@ -7,7 +7,7 @@
     + [[Principle of Main and Standby Realization]]
     + [[Principles of Cluster Implementation]]
 * [[Deploy Guide]]<br/>
-    + [[Install via HELM]]
+    + [[Install td-redis-operator via HELM]]
     + [[Install via YAML]]
 * [[Admin Guide]]
     + [[Redis Standby Delivery Example]]
