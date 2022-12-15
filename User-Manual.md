@@ -10,9 +10,10 @@
 <p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-create-ms.png" height="500" alt=""></p>
 <p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-create-cluster.png" height="500" alt=""></p>
 </pre>
-<p>1. 在主页点击资源条目对应的删除按钮并确定可以直接删除。</p>
-<p>2. 资源创建分主备和集群两种类型，创建的规格基本和主流公有云Redis产品对齐。</p>
-<p>3. 关于开启NodeIP，NodeIP开启前提是K8S有对应的外部网络方案，并提供实际IP，这样结合svc NodePort方式，开启外部IP后将提供VIP:Nodeport的访问方式。</p>
+<p>1. You can remove it from the overview page, point out to the back side of redis.</p>
+<p>2. Supporting HA and Cluster type, can be arranged according to the built-in standard.</p>
+<p>3. NodeIP usage premise: K8S compatible external network scheme, also provides actual IP, this combined svc NodePort method.</p>
+<p>4. `VIP: Nodeport` visit method provided by external IP for Qi.</p>
 
 <h3>功能页</h3>
 <pre>
