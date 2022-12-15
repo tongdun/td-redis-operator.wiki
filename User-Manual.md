@@ -15,7 +15,7 @@
 <p>3. NodeIP usage premise: K8S compatible external network scheme, also provides actual IP, this combined svc NodePort method.</p>
 <p>4. "VIP:Nodeport" visit method provided by external IP for Qi.</p>
 
-<h3>Function page</h3>
+<h3>Details page</h3>
 <pre>
 <p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-operator.png" height="500" alt=""></p>
 </pre>
