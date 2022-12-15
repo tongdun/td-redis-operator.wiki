@@ -23,7 +23,7 @@ Current scale：
 
 * Name: td-redis-operator
 * Language: Golang
-* Positioning: Completely based on cloud native technology to realize resource lifecycle management, fault self-healing, HA, etc.
+* Completely based on cloud native technology to realize resource lifecycle management, fault self-healing, HA, etc.
 
 Click here to view detailed information about Introduction.
 
