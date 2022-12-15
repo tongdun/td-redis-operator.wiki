@@ -14,6 +14,10 @@ $ kubectl apply -f https://raw.githubusercontent.com/tongdun/td-redis-operator/m
 
 ```
 
-<h3>About the installation of web management platform components:</h3>
+<h3>Install the web management platform:</h3>
 
-https://github.com/tongdun/td-redis-operator/wiki/Install-the-Web-Platform
+```
+$ kubectl apply -f https://raw.githubusercontent.com/tongdun/td-redis-operator/main/deploy/web-deploy.yaml
+```
+
+You can <a href="https://github.com/tongdun/td-redis-operator/wiki/Install-the-Web-Platform">click here to view more installation instructions about the web management platform</a>.
