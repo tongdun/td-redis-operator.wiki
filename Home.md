@@ -25,7 +25,6 @@ Current scale：
 * Language: Golang
 * Completely based on cloud native technology to realize resource lifecycle management, fault self-healing, HA, etc.
 
-Click here to view detailed information about Introduction.
 
 <br>
 
