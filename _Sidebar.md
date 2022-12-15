@@ -7,8 +7,8 @@
     + [[Principle of Main and Standby Realization]]
     + [[Principles of Cluster Implementation]]
 * [[Deploy Guide]]<br/>
-    + [[Deploy by YAML]]
-    + [[Deploy by Helm]]
+    + [[Using YAML installation method]]
+    + [[Use HELM installation method]]
 * [[Admin Guide]]
     + [[Redis Standby Delivery Example]]
     + [[Redis Cluster Delivery Example]]
