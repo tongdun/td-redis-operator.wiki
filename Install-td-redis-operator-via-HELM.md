@@ -1,6 +1,3 @@
-# td-redis-operator
-
-Installs the [td-redis-operator](https://github.com/tongdun/td-redis-operator)
 
 ## Prerequisites
 
