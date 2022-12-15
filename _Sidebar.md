@@ -13,7 +13,7 @@
     + [[Redis Standby Delivery Example]]
     + [[Redis Cluster Delivery Example]]
 * [[Web Manager]]
-    + [[Overview of Web Manager]]
+    + [[Introduction to Web Management Platform]]
     + [[Deploy]]
     + [[User Manual]]
 * [[Performance Testing]]
