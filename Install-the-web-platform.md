@@ -9,7 +9,7 @@ Pre-preparation notes:
 * Install via YAML: Before using YAML to install the web platform, you need to complete the operator deployment of td-redis-operator.
 <br>
 
-<h3>Use HELM installation method</h3>
+<h3>Install the web management platform via HELM</h3>
 
 ```
 Set parameters "--set type=manager" Install WEB management platform
@@ -22,7 +22,7 @@ More references:
 
 <br>
 
-<h3>Using YAML installation method</h3>
+<h3>Install the web management platform via YAML</h3>
 
 ```
 $ kubectl apply -f https://raw.githubusercontent.com/tongdun/td-redis-operator/main/deploy/web-deploy.yaml
