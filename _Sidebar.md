@@ -8,7 +8,7 @@
     + [[Principles of Cluster Implementation]]
 * [[Deploy Guide]]<br/>
     + [[Install td-redis-operator via HELM]]
-    + [[Install via YAML]]
+    + [[Install td-redis-operator via YAML]]
 * [[Admin Guide]]
     + [[Redis Standby Delivery Example]]
     + [[Redis Cluster Delivery Example]]
