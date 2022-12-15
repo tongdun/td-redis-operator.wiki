@@ -5,8 +5,8 @@
 
 Pre-preparation notes:
 * The latest image is pushed to <a href="https://hub.docker.com/u/tongduncloud/">tongduncloud public container image center</a>, you can modify the container image address in the deployment file as needed.
-* Use HELM installation method: support HELM deployment method, HELM integrates operator and web platform. Using HELM can fully automate the deployment of operators and web platforms.
-* Using YAML installation method: Before using YAML to install the web platform, you need to complete the operator deployment of td-redis-operator.
+* Install via HELM: support HELM deployment method, HELM integrates operator and web platform. Using HELM can fully automate the deployment of operators and web platforms.
+* Install via YAML: Before using YAML to install the web platform, you need to complete the operator deployment of td-redis-operator.
 <br>
 
 <h3>Use HELM installation method</h3>
