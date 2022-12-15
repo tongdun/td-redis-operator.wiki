@@ -25,7 +25,6 @@ $ helm install --namespace=redis [RELEASE_NAME] td-redis-operator/td-redis-opera
 or
 $ helm install [RELEASE_NAME] td-redis-operator/td-redis-operator # will be installed into the default namespace
 
-
 $ helm install --namespace=redis [RELEASE_NAME] td-redis-operator/td-redis-operator --set type=cluster
 # You can use --set type=cluster or type=standby to choice which kind of redis to be installed .
 # use --set type=manager to install the dashboard of td-redis-manager
@@ -54,6 +53,26 @@ td-redis-operator-65bf6989bf-tdc6k     1/1     Running   0          32s
 ```
 
 _See [helm install](https://helm.sh/docs/helm/helm_install/) for command documentation._
+
+
+
+
+
+
+<h3>Install the web management platform:</h3>
+
+```
+Set parameters "--set type=manager" Install WEB management platform
+
+$ helm install --namespace=redis [RELEASE_NAME] td-redis-operator/td-redis-operator --set type=manager
+```
+
+You can <a href="https://github.com/tongdun/td-redis-operator/wiki/Install-the-Web-Platform">click here to view more installation instructions about the web management platform</a>.
+
+
+
+
+
 
 ## Uninstall Chart
 
