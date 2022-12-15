@@ -31,4 +31,4 @@ Provides the following functions:
 <pre>
 <p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-config.png" height="500" alt=""></p>
 </pre>
-<p>暴露大多数可能调整的核心参数，均可动态调整</p>
+<p>Most of the core parameters support dynamic adjustment.</p>
