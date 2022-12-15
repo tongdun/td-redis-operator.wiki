@@ -1,6 +1,6 @@
 <div class="blog_content">
     <div style="font-size: 14px;" class="iteye-blog-content-contain">
-<h1>简介</h1>
+<h1>Introduction</h1>
 <p> We integrate the web management interface in the new version to make it easier for you to use redis-operator.</p>
 <p><img height="500" width="900" src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-main.png" alt=""></p>
 <ol>
