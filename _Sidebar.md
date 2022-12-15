@@ -15,7 +15,7 @@
 * [[Web Management Platform]]
     + [[Introduction to Web Platform]]
     + [[Deploy]]
-    + [[User Manual]]
+    + [[Web platform operation guide]]
 * [[Performance Testing]]
 * [[FAQ]]
 
