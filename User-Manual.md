@@ -1,18 +1,18 @@
 <h1>Instructions for use</h1>
-<h3>Home</h3>
+<h3>Overview</h3>
 <pre>
 <p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-main.png" height="500" alt=""></p>
 </pre>
-<p>主页提供资源条目信息和简单搜索以及详细信息和功能入口</p>
+<p>Overview page provides information and simple search and detailed information and function entrance.</p>
 
 <h3>CRUD</h3>
 <pre>
 <p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-create-ms.png" height="500" alt=""></p>
 <p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-create-cluster.png" height="500" alt=""></p>
 </pre>
-<p>1.  在主页点击资源条目对应的删除按钮并确定可以直接删除</p>
-<p>2.  资源创建分主备和集群两种类型，创建的规格基本和主流公有云Redis产品对齐</p>
-<p>3.  关于开启NodeIP，NodeIP开启前提是K8S有对应的外部网络方案，并提供实际IP，这样结合svc NodePort方式，开启外部IP后将提供VIP:Nodeport的访问方式</p>
+<p>1. 在主页点击资源条目对应的删除按钮并确定可以直接删除。</p>
+<p>2. 资源创建分主备和集群两种类型，创建的规格基本和主流公有云Redis产品对齐。</p>
+<p>3. 关于开启NodeIP，NodeIP开启前提是K8S有对应的外部网络方案，并提供实际IP，这样结合svc NodePort方式，开启外部IP后将提供VIP:Nodeport的访问方式。</p>
 
 <h3>功能页</h3>
 <pre>
