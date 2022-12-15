@@ -32,6 +32,7 @@ manager   ClusterIP   10.59.52.4   <none>        8088/TCP   7d1h
 ```
 
 The "cluster ip:port" shown above is the service address.
+<br>
 If the K8S cluster does not communicate with the external network, you can consider changing the SVC type to "nodeport", and use nodeport for external access.
 
 <br>
