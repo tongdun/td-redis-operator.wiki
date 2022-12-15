@@ -1,14 +1,14 @@
 <h1>Instructions for use</h1>
 <h3>Overview</h3>
 <pre>
-<p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-main.png" height="500" alt=""></p>
+<p><img src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-main.png" alt=""></p>
 </pre>
 <p>Overview page provides information and simple search and detailed information and function entrance.</p>
 
 <h3>Create Redis</h3>
 <pre>
-<p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-create-ms.png" height="500" alt=""></p>
-<p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-create-cluster.png" height="500" alt=""></p>
+<p><img src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-create-ms.png" alt=""></p>
+<p><img src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-create-cluster.png" alt=""></p>
 </pre>
 <p>1. You can remove it from the overview page, point out to the back side of redis.</p>
 <p>2. Supporting HA and Cluster type, can be arranged according to the built-in standard.</p>
@@ -17,7 +17,7 @@
 
 <h3>Details page</h3>
 <pre>
-<p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-operator.png" height="500" alt=""></p>
+<p><img src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-operator.png" alt=""></p>
 </pre>
 
 Provides the following functions:
@@ -29,6 +29,6 @@ Provides the following functions:
 
 <h3>Configuration page</h3>
 <pre>
-<p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-config.png" height="500" alt=""></p>
+<p><img src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-config.png" alt=""></p>
 </pre>
 <p>Most of the core parameters support dynamic adjustment.</p>
