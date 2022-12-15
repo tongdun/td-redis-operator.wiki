@@ -1,5 +1,3 @@
-<h1>Instructions for use</h1>
-<br>
 
 <h3>Overview</h3>
 <pre>
