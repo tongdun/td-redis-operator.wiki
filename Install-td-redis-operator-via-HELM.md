@@ -52,12 +52,6 @@ sentinel-tom-2                         1/1     Running   0          23s
 td-redis-operator-65bf6989bf-tdc6k     1/1     Running   0          32s
 ```
 
-_See [helm install](https://helm.sh/docs/helm/helm_install/) for command documentation._
-
-
-
-
-
 
 <h3>Install the web management platform:</h3>
 
@@ -70,7 +64,7 @@ $ helm install --namespace=redis [RELEASE_NAME] td-redis-operator/td-redis-opera
 You can <a href="https://github.com/tongdun/td-redis-operator/wiki/Install-the-Web-Platform">click here to view more installation instructions about the web management platform</a>.
 
 
-
+_See [helm install](https://helm.sh/docs/helm/helm_install/) for command documentation._
 
 
 
