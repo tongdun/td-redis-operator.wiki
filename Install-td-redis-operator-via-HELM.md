@@ -52,12 +52,9 @@ sentinel-tom-2                         1/1     Running   0          23s
 td-redis-operator-65bf6989bf-tdc6k     1/1     Running   0          32s
 ```
 
-
-<h3>Install the web management platform:</h3>
+You can set parameters "--set type=manager" to install the web management platform.
 
 ```
-Set parameters "--set type=manager" Install WEB management platform
-
 $ helm install --namespace=redis [RELEASE_NAME] td-redis-operator/td-redis-operator --set type=manager
 ```
 
