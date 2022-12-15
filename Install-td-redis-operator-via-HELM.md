@@ -58,7 +58,7 @@ You can set parameters "--set type=manager" to install the web management platfo
 $ helm install --namespace=redis [RELEASE_NAME] td-redis-operator/td-redis-operator --set type=manager
 ```
 
-You can <a href="https://github.com/tongdun/td-redis-operator/wiki/Install-the-Web-Platform">click here to view more installation instructions about the web management platform</a>.
+You can <a href="https://github.com/tongdun/td-redis-operator/wiki/Install-the-Web-Platform">view more installation instructions about the web management platform</a>.
 
 
 _See [helm install](https://helm.sh/docs/helm/helm_install/) for command documentation._
