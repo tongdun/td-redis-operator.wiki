@@ -1,5 +1,5 @@
-<h1>使用介绍</h1>
-<h3>首页</h3>
+<h1>Instructions for use</h1>
+<h3>Home</h3>
 <pre>
 <p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-main.png" height="500" alt=""></p>
 </pre>
