@@ -6,7 +6,7 @@
     + [[Redis Architecture and Scenarios]]
     + [[Principle of Main and Standby Realization]]
     + [[Principles of Cluster Implementation]]
-* [[Deploy Guide]]<br/>
+* [[Installation Guide]]<br/>
     + [[Install td-redis-operator via HELM]]
     + [[Install td-redis-operator via YAML]]
 * [[Admin Guide]]
