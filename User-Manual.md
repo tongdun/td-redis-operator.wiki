@@ -1,9 +1,12 @@
 <h1>Instructions for use</h1>
+<br>
+
 <h3>Overview</h3>
 <pre>
 <p><img src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-main.png" alt=""></p>
 </pre>
 <p>Overview page provides information and simple search and detailed information and function entrance.</p>
+<br>
 
 <h3>Create Redis</h3>
 <pre>
@@ -14,6 +17,7 @@
 <p>2. Supporting HA and Cluster type, can be arranged according to the built-in standard.</p>
 <p>3. NodeIP usage premise: K8S compatible external network scheme, also provides actual IP, this combined svc NodePort method.</p>
 <p>4. "VIP:Nodeport" visit method provided by external IP for Qi.</p>
+<br>
 
 <h3>Details page</h3>
 <pre>
@@ -25,10 +29,11 @@ Provides the following functions:
 <p>2. Slow query analysis: You can obtain the slow query of Redis to locate the problem. </p>
 <p>3. Elastic scaling: The allocation of existing resources is adjusted dynamically. During the adjustment period, the service runs normally. </p>
 <p>4. Clear data</p>
-
+<br>
 
 <h3>Configuration page</h3>
 <pre>
 <p><img src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-config.png" alt=""></p>
 </pre>
 <p>Most of the core parameters support dynamic adjustment.</p>
+<br>
