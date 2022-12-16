@@ -5,7 +5,7 @@
 </pre>
 <p>主页提供资源条目信息和简单搜索以及详细信息和功能入口</p>
 
-<h3>CRUD</h3>
+<h3>新建Redis集群</h3>
 <pre>
 <p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-create-ms.png" height="500" alt=""></p>
 <p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-create-cluster.png" height="500" alt=""></p>
