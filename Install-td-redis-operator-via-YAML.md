@@ -1,4 +1,4 @@
-# Install td-redis-operator via HELM
+# Install td-redis-operator via YAML
 
 <h3>Precautions before deployment:</h3>
 
