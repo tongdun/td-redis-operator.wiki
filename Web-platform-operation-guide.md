@@ -29,7 +29,7 @@ Provides the following functions:
 <p>4. Clear data</p>
 <br>
 
-<h3>Configuration page</h3>
+<h3>Configuration</h3>
 <pre>
 <p><img src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-config.png" alt=""></p>
 </pre>
