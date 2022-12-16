@@ -34,7 +34,7 @@ Current scale：
 
 Principle description:
 * Based on <a href="https://kubernetes.io/docs/concepts/extend-kubernetes/operator/">Operator</a> open source products, it is completely operated and maintained on kubernetes.
-* Support two kinds of Redis instance management delivery, namely Redis active and standby and RedisCluster.
+* Two types of HA and RedisCluster are supported.
 
 <br>
 
