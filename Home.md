@@ -32,7 +32,7 @@ Current scale：
 
 ![td-redis-operator](https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-arch.jpg)
 
-Principle description:
+Description:
 * Based on <a href="https://kubernetes.io/docs/concepts/extend-kubernetes/operator/">Operator</a> open source products, it is completely operated and maintained on kubernetes.
 * Two types of RedisCluster and Active/Standby are supported.
 
