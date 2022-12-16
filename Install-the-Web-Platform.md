@@ -11,9 +11,9 @@ Pre-preparation notes:
 
 <h3>Install the web management platform via HELM</h3>
 
-```
 Set parameters "--set type=manager" Install WEB management platform
 
+```
 $ helm install --namespace=redis [RELEASE_NAME] td-redis-operator/td-redis-operator --set type=manager
 ```
 
