@@ -72,7 +72,7 @@ apiVersion: cache.tongdun.net/v1alpha1
 * ProxyImage: proxy mirror
 <br>
 
-## Related implementation introduction
+## Related Principles
 
 * &nbsp;&nbsp;&nbsp;[[Principle of Active Standby]]
 * &nbsp;&nbsp;&nbsp;[[Principles of Redis Cluster]]
