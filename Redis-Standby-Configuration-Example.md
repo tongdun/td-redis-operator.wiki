@@ -1,8 +1,5 @@
-# Redis Standby Delivery Example
 
-## CRD Example
-
-<h3 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">Resource instance</h3>
+<h3 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">CRD Resource Instance</h3>
 
 ```
 kind: RedisStandby
