@@ -14,7 +14,7 @@
     + [[Redis Cluster Delivery Example]]
 * [[Web Management Platform]]
     + [[Introduction to Web Platform]]
-    + [[Install the Web Platform]]
+    + [[Install the web management dashboard]]
     + [[Web platform operation guide]]
 * [[Performance Testing]]
 * [[FAQ]]
