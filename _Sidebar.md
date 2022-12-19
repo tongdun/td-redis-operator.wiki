@@ -12,7 +12,7 @@
 * [[Admin Guide]]
     + [[Redis Standby Delivery Example]]
     + [[Redis Cluster Delivery Example]]
-* [[Web Management Platform]]
+* [[Web Management Dashboard]]
     + [[Introduction to Web Platform]]
     + [[Install the web management dashboard]]
     + [[Web platform operation guide]]
