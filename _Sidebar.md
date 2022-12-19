@@ -4,8 +4,8 @@
 * [[Introduction]]<br/>
     + [[Overview of td-redis-operator]]
     + [[Redis Architecture and Scenarios]]
-    + [[Principle of Active/Standby]]
-    + [[Principles of Redis Cluster]]
+    + [[Principle of Active and Standby]]
+    + [[Principle of Redis Cluster]]
 * [[Installation Guide]]<br/>
     + [[Install td-redis-operator via HELM]]
     + [[Install td-redis-operator via YAML]]
