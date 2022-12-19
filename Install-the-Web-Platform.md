@@ -5,13 +5,13 @@
 
 Pre-preparation notes:
 * The latest image is pushed to <a href="https://hub.docker.com/u/tongduncloud/">tongduncloud public container image center</a>, you can modify the container image address in the deployment file as needed.
-* Install via HELM: support HELM deployment method, HELM integrates operator and web platform. Using HELM can fully automate the deployment of operators and web platforms.
-* Install via YAML: Before using YAML to install the web platform, you need to complete the operator deployment of td-redis-operator.
+* Install via HELM: support HELM deployment method, HELM integrates operator and web management dashboard. Using HELM can fully automate the deployment of operators and web management dashboard.
+* Install via YAML: Before using YAML to install the web management dashboard, you need to complete the operator deployment of td-redis-operator.
 <br>
 
 <h3>Install the web management dashboard via HELM</h3>
 
-You can set parameters "--set type=manager" to install the web management platform.
+You can set parameters "--set type=manager" to install the web management dashboard of td-redis-operator.
 
 ```
 $ helm install --namespace=redis [RELEASE_NAME] td-redis-operator/td-redis-operator --set type=manager
