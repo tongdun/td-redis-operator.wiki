@@ -1,6 +1,6 @@
 # Performance Testing
 
-## Main and standby version
+## Active and Standby Mode
 
 ```
 ====== SET ======
@@ -40,7 +40,7 @@
 81366.97 requests per second
 ```
 
-## Cluster version
+## Redis Cluster Mode
 
 ```
 8 Threads
