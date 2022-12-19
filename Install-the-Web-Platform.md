@@ -18,7 +18,7 @@ $ helm install --namespace=redis [RELEASE_NAME] td-redis-operator/td-redis-opera
 ```
 
 More references:
-[Install via HELM](https://github.com/tongdun/td-redis-operator/wiki/Install-via-HELM)
+[Install via HELM](https://github.com/tongdun/td-redis-operator/wiki/Install-td-redis-operator-via-HELM)
 
 <br>
 
