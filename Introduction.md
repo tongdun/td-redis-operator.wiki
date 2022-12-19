@@ -74,6 +74,6 @@ apiVersion: cache.tongdun.net/v1alpha1
 
 ## Related implementation introduction
 
-* &nbsp;&nbsp;&nbsp;[[Principle of Main and Standby Realization]]
-* &nbsp;&nbsp;&nbsp;[[Principles of Cluster Implementation]]
+* &nbsp;&nbsp;&nbsp;[[Principle of Active Standby]]
+* &nbsp;&nbsp;&nbsp;[[Principles of Redis Cluster]]
 
