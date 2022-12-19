@@ -74,6 +74,6 @@ apiVersion: cache.tongdun.net/v1alpha1
 
 ## Related Principles
 
-* &nbsp;&nbsp;&nbsp;[[Principle of Active Standby]]
-* &nbsp;&nbsp;&nbsp;[[Principles of Redis Cluster]]
+* &nbsp;&nbsp;&nbsp;[[Principle of Active and Standby]]
+* &nbsp;&nbsp;&nbsp;[[Principle of Redis Cluster]]
 
