@@ -15,7 +15,7 @@
 * [[Web Management Dashboard]]
     + [[Introduction to Web Dashboard]]
     + [[Install the Web Dashboard]]
-    + [[Web platform operation guide]]
+    + [[Web Dashboard Operation Guide]]
 * [[Performance Testing]]
 * [[FAQ]]
 
