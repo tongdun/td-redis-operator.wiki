@@ -13,7 +13,7 @@
     + [[Redis Standby Delivery Example]]
     + [[Redis Cluster Delivery Example]]
 * [[Web Management Dashboard]]
-    + [[Introduction to Web Platform]]
+    + [[Introduction to Web Dashboard]]
     + [[Install the web management dashboard]]
     + [[Web platform operation guide]]
 * [[Performance Testing]]
