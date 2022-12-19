@@ -14,7 +14,7 @@
     + [[Redis Cluster Delivery Example]]
 * [[Web Management Dashboard]]
     + [[Introduction to Web Dashboard]]
-    + [[Install the web management dashboard]]
+    + [[Install the Web Dashboard]]
     + [[Web platform operation guide]]
 * [[Performance Testing]]
 * [[FAQ]]
