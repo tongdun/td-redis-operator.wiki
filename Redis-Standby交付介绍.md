@@ -1,4 +1,4 @@
-# Redis Standby Delivery Example
+# Redis Standby Configuration Example
 
 ## CRD Example
 
