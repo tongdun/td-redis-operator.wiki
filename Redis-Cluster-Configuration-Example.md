@@ -1,4 +1,4 @@
-<h3 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">Resource instance</h3>
+<h3 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">CRD Resource Instance</h3>
 
 ```
 kind: RedisCluster
@@ -42,7 +42,7 @@ vip          Reserved function
 
 ```
 
-<h3 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">Resource access and display</h3>
+<h3 style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">Resource Access and Display</h3>
 The resource address is
 Actual address 10.246.94.225
 Proxy address 10.246.183.54
