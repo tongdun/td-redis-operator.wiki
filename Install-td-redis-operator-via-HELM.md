@@ -1,1 +1,1 @@
-[Install td redis operator via HELM](https://github.com/tongdun/td-redis-operator/blob/main/charts/td-redis-operator/README.md)
+[Install td-redis-operator via HELM](https://github.com/tongdun/td-redis-operator/blob/main/charts/td-redis-operator/README.md)
