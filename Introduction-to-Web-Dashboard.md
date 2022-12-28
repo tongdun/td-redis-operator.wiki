@@ -1,7 +1,7 @@
 <div class="blog_content">
     <div style="font-size: 14px;" class="iteye-blog-content-contain">
 <h1>Introduction</h1>
-<p> We integrate the web management interface in the new version to make it easier for you to use td-redis-operator.</p>
+<p> We integrate the Web Management Dashboard in the new version to make it easier for you to use td-redis-operator.</p>
 <p><img src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-main.png" alt=""></p>
 
 Design Ideas of Web Management Dashboard
