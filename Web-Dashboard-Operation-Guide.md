@@ -33,5 +33,5 @@ Provides the following functions:
 <pre>
 <p><img src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-config.png" alt=""></p>
 </pre>
-<p>Most of the core parameters support dynamic adjustment.</p>
+<p>Most key parameters support dynamic configuration.</p>
 <br>
