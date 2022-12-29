@@ -1,14 +1,14 @@
 <h1>使用介绍</h1>
 <h3>首页</h3>
 <pre>
-<p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-main.png" height="500" alt=""></p>
+<p><img src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-main.png" ></p>
 </pre>
 <p>主页提供资源条目信息和简单搜索以及详细信息和功能入口</p>
 
 <h3>新建Redis集群</h3>
 <pre>
-<p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-create-ms.png" height="500" alt=""></p>
-<p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-create-cluster.png" height="500" alt=""></p>
+<p><img src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-create-ms.png" ></p>
+<p><img src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-create-cluster.png" ></p>
 </pre>
 <p>1.  在主页点击资源条目对应的删除按钮并确定可以直接删除</p>
 <p>2.  资源创建分主备和集群两种类型，创建的规格基本和主流公有云Redis产品对齐</p>
@@ -16,7 +16,7 @@
 
 <h3>Redis集群详情</h3>
 <pre>
-<p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-operator.png" height="500" alt=""></p>
+<p><img src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-operator.png" ></p>
 </pre>
 提供以下功能
 <p>1.  查看密码，提供获取明文Redis Auth密码</p>
@@ -26,6 +26,6 @@
 
 <h3>配置修改页面</h3>
 <pre>
-<p><img width="848" src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-config.png" height="500" alt=""></p>
+<p><img src="https://github.com/tongdun/td-redis-operator/blob/main/docs/imgs/td-redis-operator-ui-config.png" ></p>
 </pre>
 <p>暴露大多数可能调整的核心参数，均可动态调整</p>
